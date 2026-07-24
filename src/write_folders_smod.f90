@@ -1,0 +1,81 @@
+Submodule ( outlook_rules_data_mod ) write_folders_smod
+!
+  Implicit None
+!
+Contains
+!
+  Module Procedure Write_Folders
+!
+     Use string_data_mod
+!
+     Integer(KIND=ikind)        :: word, LU
+     Character(LEN=Word_Length) :: Folder
+     Character(LEN=1024)        :: FILE
+     Logical                    :: First, debug_flag
+     Type ( String_Data )       :: SD
+!
+     If ( Present(debug) ) Then
+        debug_flag = debug
+     Else
+        debug_flag = .false.
+     End If
+!
+     Success = .true.
+!
+     If ( debug_flag ) Then
+        Write ( *, '(//,a)' ) 'DEBUG: Writing Folders'
+     End If
+!
+     Folder = ORD%Out_Words(1)
+     First = .true.
+     Do word = 1, ORD%Number_Out_Words
+!
+        If ( SD%String_Compare ( Folder, ORD%Out_Words(word) ) ) Then
+!
+           If ( First ) Then
+!
+              FILE = 'Out/' // trim(Folder) // '.dat'
+              FILE = Clean ( FILE )
+              First = .false.
+!              Open ( newunit=LU, file=FILE, status='replace' )
+              If ( debug_flag ) Then
+                 Write ( *, '(/,4a)' ) 'DEBUG: Opening ', trim(Folder), ' as file name ', trim(FILE)
+              End If
+!
+           Else
+!
+!              Close ( unit=LU )
+              If ( debug_flag ) Then
+                 Write ( *, '(4a)' ) 'DEBUG: Closing ', trim(Folder), ' as file name ', trim(FILE)
+              End If
+              Folder = ORD%Out_Words(word+1)
+              First = .true.
+              If ( debug_flag ) Then
+                 Write ( *, '(4a)' ) 'DEBUG: The next folder to open is ', trim(Folder)
+              End If
+           End If
+!
+        Else
+!
+!           Write ( unit=LU, fmt='(a)' ) trim(ORD%Out_Words(word))
+           If ( debug_flag ) Then
+              Write ( *, '(6a)' ) 'DEBUG: Writing ', trim(ORD%Out_Words(word)), ' for ', trim(Folder), ' in ', trim(FILE)
+           End If
+!
+        End If
+!
+     End Do
+!
+  End    Procedure Write_Folders
+!
+  Function Clean ( FILE ) Result ( Clean_File )
+    Character(LEN=*), Intent(in) :: FILE
+    Character(LEN=len(FILE))     :: Clean_File
+    Integer(KIND=ikind)          :: i
+    Clean_File = FILE
+    Do i = 1, len_trim(Clean_File)
+       If ( Clean_File(i:i) .eq. ' ' ) Clean_File(i:i) = '_'
+    End Do
+  End Function Clean
+!
+End Submodule write_folders_smod
