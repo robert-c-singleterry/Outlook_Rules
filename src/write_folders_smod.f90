@@ -41,6 +41,7 @@ Contains
                  Write ( *, '(/,4a)' ) 'DEBUG: Opening ', trim(Folder), ' as file name ', trim(FILE)
               Else
                  Open ( newunit=LU, file=FILE, status='replace' )
+                 Write ( LU, '(2a)' ) 'Folder = ', trim(Folder)
               End If
 !
            Else
@@ -74,7 +75,9 @@ Contains
     Integer(KIND=ikind)          :: i
     Clean_File = FILE
     Do i = 1, len_trim(Clean_File)
-       If ( Clean_File(i:i) .eq. ' ' ) Clean_File(i:i) = '_'
+       If ( Clean_File(i:i) .eq. ' '      ) Clean_File(i:i) = '_'
+       If ( Clean_File(i:i) .eq. '&'      ) Clean_File(i:i) = '_'
+       If ( Clean_File(i:i) .eq. char(39) ) Clean_File(i:i) = '_'
     End Do
   End Function Clean
 !

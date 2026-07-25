@@ -9,7 +9,7 @@ Program outlook_rules
 !
   Integer(KIND=ikind)         :: LU
   Character(LEN=1024)         :: FILE = 'Data/outlook_rules.rwz'
-  Logical                     :: debug = .true.
+  Logical                     :: debug = .false.
   Type ( Outlook_Rules_Data ) :: ORD
 !
   Open ( newunit=LU, file=FILE, status='old' )
