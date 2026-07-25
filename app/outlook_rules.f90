@@ -22,6 +22,10 @@ Program outlook_rules
      Error Stop "Create_Words failed"
   End If
 !
+  If ( .not. ORD%Create_Ignore_Words ( debug ) ) Then
+     Error Stop "Create_Ignore_Words failed"
+  End If
+!
   If ( .not. ORD%Tag_Junk_Words ( debug ) ) Then
      Error Stop "Tag_Junk_Words failed"
   End If
@@ -30,10 +34,12 @@ Program outlook_rules
      Error Stop "Tag_Label_Words failed"
   End If
 !
-stop
-!
   If ( .not. ORD%Create_Out_Words ( debug ) ) Then
      Error Stop "Create_Out_Words failed"
+  End If
+!
+  If ( .not. ORD%Tag_Out_Words ( debug ) ) Then
+     Error Stop "Tag_Out_Words failed"
   End If
 !
   If ( .not. ORD%Write_Folders ( debug ) ) Then

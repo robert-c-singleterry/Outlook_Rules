@@ -6,7 +6,7 @@ Contains
 !
   Module Procedure Create_Words
 !
-     Integer(KIND=ikind)  :: i, word, cnt, iletter, iword, pos
+     Integer(KIND=ikind)  :: i, word, cnt, iletter, iword, pos, ignore
      Character(LEN=1)     :: letter
      Logical              :: debug_flag
 !
@@ -42,16 +42,16 @@ Contains
 !
         If ( ( iletter .ge. 32 )  .and.  ( iletter .le. 126 ) ) Then
            If ( cnt .gt. 2 ) Then
-              iword = iword + 1
               pos = 1
+              iword = iword + 1
            End If
            ORD%Words(iword)(pos:pos) = letter
            pos = pos + 1
            cnt = 1
-        Else
 !
 ! Not an ASCII character
 !
+        Else
            cnt = cnt + 1
         End If
 !

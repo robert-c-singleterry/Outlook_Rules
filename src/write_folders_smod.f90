@@ -26,40 +26,40 @@ Contains
         Write ( *, '(//,a)' ) 'DEBUG: Writing Folders'
      End If
 !
-     Folder = ORD%Out_Words(1)
      First = .true.
      Do word = 1, ORD%Number_Out_Words
 !
-        If ( SD%String_Compare ( Folder, ORD%Out_Words(word) ) ) Then
+        If ( ORD%Out_Labels(word) ) Then
 !
            If ( First ) Then
 !
+              Folder = ORD%Out_Words(word)
               FILE = 'Out/' // trim(Folder) // '.dat'
               FILE = Clean ( FILE )
               First = .false.
-!              Open ( newunit=LU, file=FILE, status='replace' )
               If ( debug_flag ) Then
                  Write ( *, '(/,4a)' ) 'DEBUG: Opening ', trim(Folder), ' as file name ', trim(FILE)
+              Else
+                 Open ( newunit=LU, file=FILE, status='replace' )
               End If
 !
            Else
 !
-!              Close ( unit=LU )
-              If ( debug_flag ) Then
-                 Write ( *, '(4a)' ) 'DEBUG: Closing ', trim(Folder), ' as file name ', trim(FILE)
-              End If
-              Folder = ORD%Out_Words(word+1)
               First = .true.
               If ( debug_flag ) Then
-                 Write ( *, '(4a)' ) 'DEBUG: The next folder to open is ', trim(Folder)
+                 Write ( *, '(4a)' ) 'DEBUG: Closing ', trim(Folder), ' as file name ', trim(FILE)
+              Else
+                 Close ( unit=LU )
               End If
+!
            End If
 !
         Else
 !
-!           Write ( unit=LU, fmt='(a)' ) trim(ORD%Out_Words(word))
            If ( debug_flag ) Then
               Write ( *, '(6a)' ) 'DEBUG: Writing ', trim(ORD%Out_Words(word)), ' for ', trim(Folder), ' in ', trim(FILE)
+           Else
+              Write ( unit=LU, fmt='(a)' ) trim(ORD%Out_Words(word))
            End If
 !
         End If
