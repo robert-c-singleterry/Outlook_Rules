@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:21001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='rewardsnetwork.com'/>
+                <apps:property name='from'                        value='rewardsnetwork.com'/>
                 <apps:property name='label'                      value='[Gmail]/Delta Airlines'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:21002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='delta.com'/>
+                <apps:property name='from'                        value='delta.com'/>
                 <apps:property name='label'                      value='[Gmail]/Delta Airlines'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:21003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='delta@express.medallia.com'/>
+                <apps:property name='from'                        value='delta@express.medallia.com'/>
                 <apps:property name='label'                      value='[Gmail]/Delta Airlines'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:21004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='allianzassistance.com'/>
+                <apps:property name='from'                        value='allianzassistance.com'/>
                 <apps:property name='label'                      value='[Gmail]/Delta Airlines'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:81001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vastage.org'/>
+                <apps:property name='from'                        value='vastage.org'/>
                 <apps:property name='label'                      value='[Gmail]/VA Stage'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:81002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vastage.com'/>
+                <apps:property name='from'                        value='vastage.com'/>
                 <apps:property name='label'                      value='[Gmail]/VA Stage'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:81003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='richmondshakespeare.org'/>
+                <apps:property name='from'                        value='richmondshakespeare.org'/>
                 <apps:property name='label'                      value='[Gmail]/VA Stage'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

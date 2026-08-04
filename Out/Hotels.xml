@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:33001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hilton.com'/>
+                <apps:property name='from'                        value='hilton.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:33002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='marriott.com'/>
+                <apps:property name='from'                        value='marriott.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:33003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wynnlasvegas.com'/>
+                <apps:property name='from'                        value='wynnlasvegas.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:33004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hiltongrandvacations.com'/>
+                <apps:property name='from'                        value='hiltongrandvacations.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:33005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='visitwynn.com'/>
+                <apps:property name='from'                        value='visitwynn.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:33006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='invite_hampton'/>
+                <apps:property name='from'                        value='invite_hampton'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:33007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hiltonemail.com'/>
+                <apps:property name='from'                        value='hiltonemail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:33008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hiltonhhonors.net'/>
+                <apps:property name='from'                        value='hiltonhhonors.net'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:33009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ichotelsgroup.com'/>
+                <apps:property name='from'                        value='ichotelsgroup.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:33010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='omnihotels.com'/>
+                <apps:property name='from'                        value='omnihotels.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:33011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wyndham.com'/>
+                <apps:property name='from'                        value='wyndham.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:33012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hiltonresconfirm.com'/>
+                <apps:property name='from'                        value='hiltonresconfirm.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:33013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hiltonhhonors.com'/>
+                <apps:property name='from'                        value='hiltonhhonors.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:33014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ihg.com'/>
+                <apps:property name='from'                        value='ihg.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:33015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hyatt.com'/>
+                <apps:property name='from'                        value='hyatt.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:33016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mar0.net'/>
+                <apps:property name='from'                        value='mar0.net'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -221,7 +221,7 @@
                 <id>tag:mail.google.com,2008:filter:33017</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='springhillsuites.com'/>
+                <apps:property name='from'                        value='springhillsuites.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -234,7 +234,7 @@
                 <id>tag:mail.google.com,2008:filter:33018</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='HyattE-Concierge.com'/>
+                <apps:property name='from'                        value='HyattE-Concierge.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -247,7 +247,7 @@
                 <id>tag:mail.google.com,2008:filter:33019</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='tripadvisor.com'/>
+                <apps:property name='from'                        value='tripadvisor.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -260,7 +260,7 @@
                 <id>tag:mail.google.com,2008:filter:33020</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hgvc.com'/>
+                <apps:property name='from'                        value='hgvc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -273,7 +273,7 @@
                 <id>tag:mail.google.com,2008:filter:33021</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hiltonhotelsofwashingtondc.com'/>
+                <apps:property name='from'                        value='hiltonhotelsofwashingtondc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -286,7 +286,7 @@
                 <id>tag:mail.google.com,2008:filter:33022</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='marriott-email.com'/>
+                <apps:property name='from'                        value='marriott-email.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -299,7 +299,7 @@
                 <id>tag:mail.google.com,2008:filter:33023</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hiltonhonors.com'/>
+                <apps:property name='from'                        value='hiltonhonors.com'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -312,7 +312,7 @@
                 <id>tag:mail.google.com,2008:filter:33024</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='MYHHOTELS.COM'/>
+                <apps:property name='from'                        value='MYHHOTELS.COM'/>
                 <apps:property name='label'                      value='[Gmail]/Hotels'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

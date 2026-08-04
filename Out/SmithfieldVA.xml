@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:64001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='smithfieldva.gov'/>
+                <apps:property name='from'                        value='smithfieldva.gov'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:64002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nngov.com'/>
+                <apps:property name='from'                        value='nngov.com'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:64003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='officialpayments.com'/>
+                <apps:property name='from'                        value='officialpayments.com'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:64004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='twai.gov'/>
+                <apps:property name='from'                        value='twai.gov'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:64005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='isleofwightus.net'/>
+                <apps:property name='from'                        value='isleofwightus.net'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:64006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='tylerportico.com'/>
+                <apps:property name='from'                        value='tylerportico.com'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

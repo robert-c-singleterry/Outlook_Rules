@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:73001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='myloancare.com'/>
+                <apps:property name='from'                        value='myloancare.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:73002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='rightsignature.com'/>
+                <apps:property name='from'                        value='rightsignature.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:73003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ceco-cpas.com'/>
+                <apps:property name='from'                        value='ceco-cpas.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:73004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bayviewloanservicing.com'/>
+                <apps:property name='from'                        value='bayviewloanservicing.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:73005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lakeviewloanservicing.com'/>
+                <apps:property name='from'                        value='lakeviewloanservicing.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:73006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='fema.gov'/>
+                <apps:property name='from'                        value='fema.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:73007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pay1040.com'/>
+                <apps:property name='from'                        value='pay1040.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:73008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='public.govdelivery.com'/>
+                <apps:property name='from'                        value='public.govdelivery.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:73009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hooklawcenter.com'/>
+                <apps:property name='from'                        value='hooklawcenter.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:73010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lawpay.com'/>
+                <apps:property name='from'                        value='lawpay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:73011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='irs.gov'/>
+                <apps:property name='from'                        value='irs.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:73012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hooklaw.net'/>
+                <apps:property name='from'                        value='hooklaw.net'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:73013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ratnerplc.com'/>
+                <apps:property name='from'                        value='ratnerplc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:73014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='semeconsultingnow@gmail.com'/>
+                <apps:property name='from'                        value='semeconsultingnow@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:73015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sf-notifications.com'/>
+                <apps:property name='from'                        value='sf-notifications.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:73016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='eastcoast-elderlaw.com'/>
+                <apps:property name='from'                        value='eastcoast-elderlaw.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -221,7 +221,7 @@
                 <id>tag:mail.google.com,2008:filter:73017</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='allegiantwp.com'/>
+                <apps:property name='from'                        value='allegiantwp.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -234,7 +234,7 @@
                 <id>tag:mail.google.com,2008:filter:73018</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='allegiantwp.com'/>
+                <apps:property name='from'                        value='allegiantwp.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -247,7 +247,7 @@
                 <id>tag:mail.google.com,2008:filter:73019</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bdreporting.com'/>
+                <apps:property name='from'                        value='bdreporting.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -260,7 +260,7 @@
                 <id>tag:mail.google.com,2008:filter:73020</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='advisor360.com'/>
+                <apps:property name='from'                        value='advisor360.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -273,7 +273,7 @@
                 <id>tag:mail.google.com,2008:filter:73021</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='advicepay.com'/>
+                <apps:property name='from'                        value='advicepay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -286,7 +286,7 @@
                 <id>tag:mail.google.com,2008:filter:73022</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='rssbenefits.com'/>
+                <apps:property name='from'                        value='rssbenefits.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -299,7 +299,7 @@
                 <id>tag:mail.google.com,2008:filter:73023</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='fidelity.com'/>
+                <apps:property name='from'                        value='fidelity.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -312,7 +312,7 @@
                 <id>tag:mail.google.com,2008:filter:73024</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='fmr.com'/>
+                <apps:property name='from'                        value='fmr.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -325,7 +325,7 @@
                 <id>tag:mail.google.com,2008:filter:73025</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='east-coast-elder-law'/>
+                <apps:property name='from'                        value='east-coast-elder-law'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -338,7 +338,7 @@
                 <id>tag:mail.google.com,2008:filter:73026</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='proxyvote.com'/>
+                <apps:property name='from'                        value='proxyvote.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

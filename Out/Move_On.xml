@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:46001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='moveon.org'/>
+                <apps:property name='from'                        value='moveon.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:46002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='everytown.org'/>
+                <apps:property name='from'                        value='everytown.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:46003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sandersinstitute.com'/>
+                <apps:property name='from'                        value='sandersinstitute.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:46004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dailykos.com'/>
+                <apps:property name='from'                        value='dailykos.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:46005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dccc.org'/>
+                <apps:property name='from'                        value='dccc.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:46006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='boldprogressives.org'/>
+                <apps:property name='from'                        value='boldprogressives.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:46007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='timkaine.com'/>
+                <apps:property name='from'                        value='timkaine.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:46008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bluestatedigital.com'/>
+                <apps:property name='from'                        value='bluestatedigital.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:46009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jeanneshaheen.org'/>
+                <apps:property name='from'                        value='jeanneshaheen.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:46010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='democrats.com'/>
+                <apps:property name='from'                        value='democrats.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:46011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='demandprogress.org'/>
+                <apps:property name='from'                        value='demandprogress.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:46012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='peoplesaction.org'/>
+                <apps:property name='from'                        value='peoplesaction.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:46013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='prochoiceamerica.org'/>
+                <apps:property name='from'                        value='prochoiceamerica.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:46014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vademocrats.org'/>
+                <apps:property name='from'                        value='vademocrats.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:46015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='corporateaccountability.org'/>
+                <apps:property name='from'                        value='corporateaccountability.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:46016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='democracyforamerica.com'/>
+                <apps:property name='from'                        value='democracyforamerica.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -221,7 +221,7 @@
                 <id>tag:mail.google.com,2008:filter:46017</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mercycorps.org'/>
+                <apps:property name='from'                        value='mercycorps.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -234,7 +234,7 @@
                 <id>tag:mail.google.com,2008:filter:46018</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dlcc.org'/>
+                <apps:property name='from'                        value='dlcc.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -247,7 +247,7 @@
                 <id>tag:mail.google.com,2008:filter:46019</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pelosiforcongress.org'/>
+                <apps:property name='from'                        value='pelosiforcongress.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -260,7 +260,7 @@
                 <id>tag:mail.google.com,2008:filter:46020</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pfaw.org'/>
+                <apps:property name='from'                        value='pfaw.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -273,7 +273,7 @@
                 <id>tag:mail.google.com,2008:filter:46021</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dscc.org'/>
+                <apps:property name='from'                        value='dscc.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -286,7 +286,7 @@
                 <id>tag:mail.google.com,2008:filter:46022</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vahousedems.org'/>
+                <apps:property name='from'                        value='vahousedems.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -299,7 +299,7 @@
                 <id>tag:mail.google.com,2008:filter:46023</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='credomobile.com'/>
+                <apps:property name='from'                        value='credomobile.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -312,7 +312,7 @@
                 <id>tag:mail.google.com,2008:filter:46024</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='democraticags.org'/>
+                <apps:property name='from'                        value='democraticags.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -325,7 +325,7 @@
                 <id>tag:mail.google.com,2008:filter:46025</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='berniesanders.com'/>
+                <apps:property name='from'                        value='berniesanders.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -338,7 +338,7 @@
                 <id>tag:mail.google.com,2008:filter:46026</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hmpac.com'/>
+                <apps:property name='from'                        value='hmpac.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -351,7 +351,7 @@
                 <id>tag:mail.google.com,2008:filter:46027</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bluestatedigital.com'/>
+                <apps:property name='from'                        value='bluestatedigital.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -364,7 +364,7 @@
                 <id>tag:mail.google.com,2008:filter:46028</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='elizabethwarren.com'/>
+                <apps:property name='from'                        value='elizabethwarren.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -377,7 +377,7 @@
                 <id>tag:mail.google.com,2008:filter:46029</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='democrats.org'/>
+                <apps:property name='from'                        value='democrats.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -390,7 +390,7 @@
                 <id>tag:mail.google.com,2008:filter:46030</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ralphnortham.com'/>
+                <apps:property name='from'                        value='ralphnortham.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -403,7 +403,7 @@
                 <id>tag:mail.google.com,2008:filter:46031</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ourfuture.org'/>
+                <apps:property name='from'                        value='ourfuture.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -416,7 +416,7 @@
                 <id>tag:mail.google.com,2008:filter:46032</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='actionnetwork.org'/>
+                <apps:property name='from'                        value='actionnetwork.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -429,7 +429,7 @@
                 <id>tag:mail.google.com,2008:filter:46033</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jenniferboysko.com'/>
+                <apps:property name='from'                        value='jenniferboysko.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -442,7 +442,7 @@
                 <id>tag:mail.google.com,2008:filter:46034</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='myngp.com'/>
+                <apps:property name='from'                        value='myngp.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -455,7 +455,7 @@
                 <id>tag:mail.google.com,2008:filter:46035</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='votevets.org'/>
+                <apps:property name='from'                        value='votevets.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -468,7 +468,7 @@
                 <id>tag:mail.google.com,2008:filter:46036</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ofa.us'/>
+                <apps:property name='from'                        value='ofa.us'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -481,7 +481,7 @@
                 <id>tag:mail.google.com,2008:filter:46037</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ourrevolution.com'/>
+                <apps:property name='from'                        value='ourrevolution.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -494,7 +494,7 @@
                 <id>tag:mail.google.com,2008:filter:46038</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='colorofchange.org'/>
+                <apps:property name='from'                        value='colorofchange.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -507,7 +507,7 @@
                 <id>tag:mail.google.com,2008:filter:46039</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='aclu.org'/>
+                <apps:property name='from'                        value='aclu.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -520,7 +520,7 @@
                 <id>tag:mail.google.com,2008:filter:46040</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='socialsecurityworks.org'/>
+                <apps:property name='from'                        value='socialsecurityworks.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -533,7 +533,7 @@
                 <id>tag:mail.google.com,2008:filter:46041</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='catholicsforchoice.org'/>
+                <apps:property name='from'                        value='catholicsforchoice.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -546,7 +546,7 @@
                 <id>tag:mail.google.com,2008:filter:46042</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hrc.org'/>
+                <apps:property name='from'                        value='hrc.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -559,7 +559,7 @@
                 <id>tag:mail.google.com,2008:filter:46043</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='consumerreports.org'/>
+                <apps:property name='from'                        value='consumerreports.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -572,7 +572,7 @@
                 <id>tag:mail.google.com,2008:filter:46044</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='markwarnerva.com'/>
+                <apps:property name='from'                        value='markwarnerva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -585,7 +585,7 @@
                 <id>tag:mail.google.com,2008:filter:46045</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='openmedia.org'/>
+                <apps:property name='from'                        value='openmedia.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -598,7 +598,7 @@
                 <id>tag:mail.google.com,2008:filter:46046</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='americanpossibilities.org'/>
+                <apps:property name='from'                        value='americanpossibilities.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -611,7 +611,7 @@
                 <id>tag:mail.google.com,2008:filter:46047</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kamalaharris.org'/>
+                <apps:property name='from'                        value='kamalaharris.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -624,7 +624,7 @@
                 <id>tag:mail.google.com,2008:filter:46048</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='workingfamilies.org'/>
+                <apps:property name='from'                        value='workingfamilies.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -637,7 +637,7 @@
                 <id>tag:mail.google.com,2008:filter:46049</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='goodpolitics@virginia.edu'/>
+                <apps:property name='from'                        value='goodpolitics@virginia.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -650,7 +650,7 @@
                 <id>tag:mail.google.com,2008:filter:46050</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='terrymcauliffe.com'/>
+                <apps:property name='from'                        value='terrymcauliffe.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -663,7 +663,7 @@
                 <id>tag:mail.google.com,2008:filter:46051</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='votevolosin.com'/>
+                <apps:property name='from'                        value='votevolosin.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -676,7 +676,7 @@
                 <id>tag:mail.google.com,2008:filter:46052</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jeffmerkley.com'/>
+                <apps:property name='from'                        value='jeffmerkley.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -689,7 +689,7 @@
                 <id>tag:mail.google.com,2008:filter:46053</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='actionaid.org'/>
+                <apps:property name='from'                        value='actionaid.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -702,7 +702,7 @@
                 <id>tag:mail.google.com,2008:filter:46054</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='thedreamcorps.org'/>
+                <apps:property name='from'                        value='thedreamcorps.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -715,7 +715,7 @@
                 <id>tag:mail.google.com,2008:filter:46055</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='consumer.org'/>
+                <apps:property name='from'                        value='consumer.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -728,7 +728,7 @@
                 <id>tag:mail.google.com,2008:filter:46056</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bendthearc.us'/>
+                <apps:property name='from'                        value='bendthearc.us'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -741,7 +741,7 @@
                 <id>tag:mail.google.com,2008:filter:46057</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='acluva.org'/>
+                <apps:property name='from'                        value='acluva.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -754,7 +754,7 @@
                 <id>tag:mail.google.com,2008:filter:46058</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='boldpac.com'/>
+                <apps:property name='from'                        value='boldpac.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -767,7 +767,7 @@
                 <id>tag:mail.google.com,2008:filter:46059</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='fightforthefuture.org'/>
+                <apps:property name='from'                        value='fightforthefuture.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -780,7 +780,7 @@
                 <id>tag:mail.google.com,2008:filter:46060</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='reformimmigrationforamerica.org'/>
+                <apps:property name='from'                        value='reformimmigrationforamerica.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -793,7 +793,7 @@
                 <id>tag:mail.google.com,2008:filter:46061</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='votedem.org'/>
+                <apps:property name='from'                        value='votedem.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -806,7 +806,7 @@
                 <id>tag:mail.google.com,2008:filter:46062</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='onecommonwealthva.com'/>
+                <apps:property name='from'                        value='onecommonwealthva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -819,7 +819,7 @@
                 <id>tag:mail.google.com,2008:filter:46063</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dwspac.com'/>
+                <apps:property name='from'                        value='dwspac.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -832,7 +832,7 @@
                 <id>tag:mail.google.com,2008:filter:46064</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='endcitizensunited.org'/>
+                <apps:property name='from'                        value='endcitizensunited.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -845,7 +845,7 @@
                 <id>tag:mail.google.com,2008:filter:46065</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cwa-union.org'/>
+                <apps:property name='from'                        value='cwa-union.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -858,7 +858,7 @@
                 <id>tag:mail.google.com,2008:filter:46066</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='firmaction.org'/>
+                <apps:property name='from'                        value='firmaction.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -871,7 +871,7 @@
                 <id>tag:mail.google.com,2008:filter:46067</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nolabels.org'/>
+                <apps:property name='from'                        value='nolabels.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -884,7 +884,7 @@
                 <id>tag:mail.google.com,2008:filter:46068</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vangieforcongress.com'/>
+                <apps:property name='from'                        value='vangieforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -897,7 +897,7 @@
                 <id>tag:mail.google.com,2008:filter:46069</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mcauliffeoffice.org'/>
+                <apps:property name='from'                        value='mcauliffeoffice.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -910,7 +910,7 @@
                 <id>tag:mail.google.com,2008:filter:46070</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ourfinancialsecurity.org'/>
+                <apps:property name='from'                        value='ourfinancialsecurity.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -923,7 +923,7 @@
                 <id>tag:mail.google.com,2008:filter:46071</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vahousdems.org'/>
+                <apps:property name='from'                        value='vahousdems.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -936,7 +936,7 @@
                 <id>tag:mail.google.com,2008:filter:46072</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='joebiden.com'/>
+                <apps:property name='from'                        value='joebiden.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -949,7 +949,7 @@
                 <id>tag:mail.google.com,2008:filter:46073</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alfranken.com'/>
+                <apps:property name='from'                        value='alfranken.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -962,7 +962,7 @@
                 <id>tag:mail.google.com,2008:filter:46074</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hurst4delegate.com'/>
+                <apps:property name='from'                        value='hurst4delegate.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -975,7 +975,7 @@
                 <id>tag:mail.google.com,2008:filter:46075</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nbidigital.com'/>
+                <apps:property name='from'                        value='nbidigital.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -988,7 +988,7 @@
                 <id>tag:mail.google.com,2008:filter:46076</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vahousedems.com'/>
+                <apps:property name='from'                        value='vahousedems.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1001,7 +1001,7 @@
                 <id>tag:mail.google.com,2008:filter:46077</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='usafacts.org'/>
+                <apps:property name='from'                        value='usafacts.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1014,7 +1014,7 @@
                 <id>tag:mail.google.com,2008:filter:46078</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='democraticredistricting.com'/>
+                <apps:property name='from'                        value='democraticredistricting.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1027,7 +1027,7 @@
                 <id>tag:mail.google.com,2008:filter:46079</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='stopcorporateabuse.org'/>
+                <apps:property name='from'                        value='stopcorporateabuse.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1040,7 +1040,7 @@
                 <id>tag:mail.google.com,2008:filter:46080</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='senatemajority.com'/>
+                <apps:property name='from'                        value='senatemajority.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1053,7 +1053,7 @@
                 <id>tag:mail.google.com,2008:filter:46081</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='redistrictingaction.org'/>
+                <apps:property name='from'                        value='redistrictingaction.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1066,7 +1066,7 @@
                 <id>tag:mail.google.com,2008:filter:46082</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='endcitizensunited.org'/>
+                <apps:property name='from'                        value='endcitizensunited.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1079,7 +1079,7 @@
                 <id>tag:mail.google.com,2008:filter:46083</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kendrahorn.com'/>
+                <apps:property name='from'                        value='kendrahorn.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1092,7 +1092,7 @@
                 <id>tag:mail.google.com,2008:filter:46084</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bollierforkansas.com'/>
+                <apps:property name='from'                        value='bollierforkansas.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1105,7 +1105,7 @@
                 <id>tag:mail.google.com,2008:filter:46085</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='legislativemajoritypac.com'/>
+                <apps:property name='from'                        value='legislativemajoritypac.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1118,7 +1118,7 @@
                 <id>tag:mail.google.com,2008:filter:46086</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='legislativemajority.com'/>
+                <apps:property name='from'                        value='legislativemajority.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1131,7 +1131,7 @@
                 <id>tag:mail.google.com,2008:filter:46087</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ivoteforamerica.org'/>
+                <apps:property name='from'                        value='ivoteforamerica.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1144,7 +1144,7 @@
                 <id>tag:mail.google.com,2008:filter:46088</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='314actionfund.org'/>
+                <apps:property name='from'                        value='314actionfund.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1157,7 +1157,7 @@
                 <id>tag:mail.google.com,2008:filter:46089</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='legislativemajoritypac.org'/>
+                <apps:property name='from'                        value='legislativemajoritypac.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1170,7 +1170,7 @@
                 <id>tag:mail.google.com,2008:filter:46090</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='womenscare@cs15.net'/>
+                <apps:property name='from'                        value='womenscare@cs15.net'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1183,7 +1183,7 @@
                 <id>tag:mail.google.com,2008:filter:46091</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cfp-programs@virginia.edu'/>
+                <apps:property name='from'                        value='cfp-programs@virginia.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1196,7 +1196,7 @@
                 <id>tag:mail.google.com,2008:filter:46092</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nbidigial.com'/>
+                <apps:property name='from'                        value='nbidigial.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1209,7 +1209,7 @@
                 <id>tag:mail.google.com,2008:filter:46093</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='letamericavote.org'/>
+                <apps:property name='from'                        value='letamericavote.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1222,7 +1222,7 @@
                 <id>tag:mail.google.com,2008:filter:46094</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='americanindependent.com'/>
+                <apps:property name='from'                        value='americanindependent.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1235,7 +1235,7 @@
                 <id>tag:mail.google.com,2008:filter:46095</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='markwarner.com'/>
+                <apps:property name='from'                        value='markwarner.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1248,7 +1248,7 @@
                 <id>tag:mail.google.com,2008:filter:46096</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='markwarnerforva.com'/>
+                <apps:property name='from'                        value='markwarnerforva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1261,7 +1261,7 @@
                 <id>tag:mail.google.com,2008:filter:46097</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='314action.org'/>
+                <apps:property name='from'                        value='314action.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1274,7 +1274,7 @@
                 <id>tag:mail.google.com,2008:filter:46098</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='endgopgerrymandering.org'/>
+                <apps:property name='from'                        value='endgopgerrymandering.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1287,7 +1287,7 @@
                 <id>tag:mail.google.com,2008:filter:46099</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='onecommonweathva.com'/>
+                <apps:property name='from'                        value='onecommonweathva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1300,7 +1300,7 @@
                 <id>tag:mail.google.com,2008:filter:46100</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='corporateaccountbaility.org'/>
+                <apps:property name='from'                        value='corporateaccountbaility.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1313,7 +1313,7 @@
                 <id>tag:mail.google.com,2008:filter:46101</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mikeforgunsafety.com'/>
+                <apps:property name='from'                        value='mikeforgunsafety.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1326,7 +1326,7 @@
                 <id>tag:mail.google.com,2008:filter:46102</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='markkelly.com'/>
+                <apps:property name='from'                        value='markkelly.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1339,7 +1339,7 @@
                 <id>tag:mail.google.com,2008:filter:46103</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='protectvoting.org'/>
+                <apps:property name='from'                        value='protectvoting.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1352,7 +1352,7 @@
                 <id>tag:mail.google.com,2008:filter:46104</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='usafuture.org'/>
+                <apps:property name='from'                        value='usafuture.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1365,7 +1365,7 @@
                 <id>tag:mail.google.com,2008:filter:46105</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='emilyslist.org'/>
+                <apps:property name='from'                        value='emilyslist.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1378,7 +1378,7 @@
                 <id>tag:mail.google.com,2008:filter:46106</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='herringforva.com'/>
+                <apps:property name='from'                        value='herringforva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1391,7 +1391,7 @@
                 <id>tag:mail.google.com,2008:filter:46107</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jennifercarrollfoy.com'/>
+                <apps:property name='from'                        value='jennifercarrollfoy.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1404,7 +1404,7 @@
                 <id>tag:mail.google.com,2008:filter:46108</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='!marchonwashingtonfilmfestival.org'/>
+                <apps:property name='from'                        value='marchonwashingtonfilmfestival.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1417,7 +1417,7 @@
                 <id>tag:mail.google.com,2008:filter:46109</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lcv.org'/>
+                <apps:property name='from'                        value='lcv.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1430,7 +1430,7 @@
                 <id>tag:mail.google.com,2008:filter:46110</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='herringforag.com'/>
+                <apps:property name='from'                        value='herringforag.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1443,7 +1443,7 @@
                 <id>tag:mail.google.com,2008:filter:46111</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='314votes.org'/>
+                <apps:property name='from'                        value='314votes.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1456,7 +1456,7 @@
                 <id>tag:mail.google.com,2008:filter:46112</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='conservativedirect.com'/>
+                <apps:property name='from'                        value='conservativedirect.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1469,7 +1469,7 @@
                 <id>tag:mail.google.com,2008:filter:46113</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='votedem.org'/>
+                <apps:property name='from'                        value='votedem.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1482,7 +1482,7 @@
                 <id>tag:mail.google.com,2008:filter:46114</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='turnoutpac.org'/>
+                <apps:property name='from'                        value='turnoutpac.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1495,7 +1495,7 @@
                 <id>tag:mail.google.com,2008:filter:46115</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='adamschiff.com'/>
+                <apps:property name='from'                        value='adamschiff.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1508,7 +1508,7 @@
                 <id>tag:mail.google.com,2008:filter:46116</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='abigailspanberger.com'/>
+                <apps:property name='from'                        value='abigailspanberger.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1521,7 +1521,7 @@
                 <id>tag:mail.google.com,2008:filter:46117</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ourfinancialsecurity.org'/>
+                <apps:property name='from'                        value='ourfinancialsecurity.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1534,7 +1534,7 @@
                 <id>tag:mail.google.com,2008:filter:46118</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='elaineforcongress.com'/>
+                <apps:property name='from'                        value='elaineforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1547,7 +1547,7 @@
                 <id>tag:mail.google.com,2008:filter:46119</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='actnowdems.com'/>
+                <apps:property name='from'                        value='actnowdems.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1560,7 +1560,7 @@
                 <id>tag:mail.google.com,2008:filter:46120</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='maggiehassan.com'/>
+                <apps:property name='from'                        value='maggiehassan.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1573,7 +1573,7 @@
                 <id>tag:mail.google.com,2008:filter:46121</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='timforoh.com'/>
+                <apps:property name='from'                        value='timforoh.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1586,7 +1586,7 @@
                 <id>tag:mail.google.com,2008:filter:46122</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bluesouthpac.com'/>
+                <apps:property name='from'                        value='bluesouthpac.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1599,7 +1599,7 @@
                 <id>tag:mail.google.com,2008:filter:46123</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='valdemings.com'/>
+                <apps:property name='from'                        value='valdemings.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1612,7 +1612,7 @@
                 <id>tag:mail.google.com,2008:filter:46124</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='defeatrepublicans.org'/>
+                <apps:property name='from'                        value='defeatrepublicans.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1625,7 +1625,7 @@
                 <id>tag:mail.google.com,2008:filter:46125</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='change.org'/>
+                <apps:property name='from'                        value='change.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1638,7 +1638,7 @@
                 <id>tag:mail.google.com,2008:filter:46126</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='yeswecode.com'/>
+                <apps:property name='from'                        value='yeswecode.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1651,7 +1651,7 @@
                 <id>tag:mail.google.com,2008:filter:46127</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='leftaction.com'/>
+                <apps:property name='from'                        value='leftaction.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1664,7 +1664,7 @@
                 <id>tag:mail.google.com,2008:filter:46128</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='strongertogetherva.com'/>
+                <apps:property name='from'                        value='strongertogetherva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1677,7 +1677,7 @@
                 <id>tag:mail.google.com,2008:filter:46129</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='schneiderforcongress.com'/>
+                <apps:property name='from'                        value='schneiderforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1690,7 +1690,7 @@
                 <id>tag:mail.google.com,2008:filter:46130</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dga.net'/>
+                <apps:property name='from'                        value='dga.net'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1703,7 +1703,7 @@
                 <id>tag:mail.google.com,2008:filter:46131</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='barackobama.com'/>
+                <apps:property name='from'                        value='barackobama.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1716,7 +1716,7 @@
                 <id>tag:mail.google.com,2008:filter:46132</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='moveeon.org'/>
+                <apps:property name='from'                        value='moveeon.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1729,7 +1729,7 @@
                 <id>tag:mail.google.com,2008:filter:46133</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='countdowntohealthcare.com'/>
+                <apps:property name='from'                        value='countdowntohealthcare.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1742,7 +1742,7 @@
                 <id>tag:mail.google.com,2008:filter:46134</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='begich.com'/>
+                <apps:property name='from'                        value='begich.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1755,7 +1755,7 @@
                 <id>tag:mail.google.com,2008:filter:46135</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vainauguration2018.com'/>
+                <apps:property name='from'                        value='vainauguration2018.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1768,7 +1768,7 @@
                 <id>tag:mail.google.com,2008:filter:46136</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='onwardtogether.org'/>
+                <apps:property name='from'                        value='onwardtogether.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1781,7 +1781,7 @@
                 <id>tag:mail.google.com,2008:filter:46137</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dominiondispatch.com'/>
+                <apps:property name='from'                        value='dominiondispatch.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1794,7 +1794,7 @@
                 <id>tag:mail.google.com,2008:filter:46138</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pactothefuture.org'/>
+                <apps:property name='from'                        value='pactothefuture.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1807,7 +1807,7 @@
                 <id>tag:mail.google.com,2008:filter:46139</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='aclukansas.org'/>
+                <apps:property name='from'                        value='aclukansas.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1820,7 +1820,7 @@
                 <id>tag:mail.google.com,2008:filter:46140</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jenniferwexton.com'/>
+                <apps:property name='from'                        value='jenniferwexton.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1833,7 +1833,7 @@
                 <id>tag:mail.google.com,2008:filter:46141</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sweetsurprise.com'/>
+                <apps:property name='from'                        value='sweetsurprise.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1846,7 +1846,7 @@
                 <id>tag:mail.google.com,2008:filter:46142</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='presente.org'/>
+                <apps:property name='from'                        value='presente.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1859,7 +1859,7 @@
                 <id>tag:mail.google.com,2008:filter:46143</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='classwar@box666.bluehost.com'/>
+                <apps:property name='from'                        value='classwar@box666.bluehost.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1872,7 +1872,7 @@
                 <id>tag:mail.google.com,2008:filter:46144</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='marienewmanforcongress.com'/>
+                <apps:property name='from'                        value='marienewmanforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1885,7 +1885,7 @@
                 <id>tag:mail.google.com,2008:filter:46145</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='debmcgrathforcongress.com'/>
+                <apps:property name='from'                        value='debmcgrathforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1898,7 +1898,7 @@
                 <id>tag:mail.google.com,2008:filter:46146</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='andyparkerforcongress.com'/>
+                <apps:property name='from'                        value='andyparkerforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1911,7 +1911,7 @@
                 <id>tag:mail.google.com,2008:filter:46147</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pelosiforcongress.com'/>
+                <apps:property name='from'                        value='pelosiforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1924,7 +1924,7 @@
                 <id>tag:mail.google.com,2008:filter:46148</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='proudamerican@cs15.net'/>
+                <apps:property name='from'                        value='proudamerican@cs15.net'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1937,7 +1937,7 @@
                 <id>tag:mail.google.com,2008:filter:46149</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='betoorourke.com'/>
+                <apps:property name='from'                        value='betoorourke.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1950,7 +1950,7 @@
                 <id>tag:mail.google.com,2008:filter:46150</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='salsalabs.com'/>
+                <apps:property name='from'                        value='salsalabs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1963,7 +1963,7 @@
                 <id>tag:mail.google.com,2008:filter:46151</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='salsalabs.net'/>
+                <apps:property name='from'                        value='salsalabs.net'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1976,7 +1976,7 @@
                 <id>tag:mail.google.com,2008:filter:46152</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='midwestvaluespac.org'/>
+                <apps:property name='from'                        value='midwestvaluespac.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -1989,7 +1989,7 @@
                 <id>tag:mail.google.com,2008:filter:46153</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='corybooker.com'/>
+                <apps:property name='from'                        value='corybooker.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2002,7 +2002,7 @@
                 <id>tag:mail.google.com,2008:filter:46154</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kirstengillibrand.com'/>
+                <apps:property name='from'                        value='kirstengillibrand.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2015,7 +2015,7 @@
                 <id>tag:mail.google.com,2008:filter:46155</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='credoaction.com'/>
+                <apps:property name='from'                        value='credoaction.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2028,7 +2028,7 @@
                 <id>tag:mail.google.com,2008:filter:46156</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ourtime.org'/>
+                <apps:property name='from'                        value='ourtime.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2041,7 +2041,7 @@
                 <id>tag:mail.google.com,2008:filter:46157</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='murphyforflorida.com'/>
+                <apps:property name='from'                        value='murphyforflorida.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2054,7 +2054,7 @@
                 <id>tag:mail.google.com,2008:filter:46158</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bluenationreview.com'/>
+                <apps:property name='from'                        value='bluenationreview.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2067,7 +2067,7 @@
                 <id>tag:mail.google.com,2008:filter:46159</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='petersformichigan.com'/>
+                <apps:property name='from'                        value='petersformichigan.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2080,7 +2080,7 @@
                 <id>tag:mail.google.com,2008:filter:46160</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='actblue.com'/>
+                <apps:property name='from'                        value='actblue.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2093,7 +2093,7 @@
                 <id>tag:mail.google.com,2008:filter:46161</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hillaryclinton.com'/>
+                <apps:property name='from'                        value='hillaryclinton.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2106,7 +2106,7 @@
                 <id>tag:mail.google.com,2008:filter:46162</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='progressivesunited.org'/>
+                <apps:property name='from'                        value='progressivesunited.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2119,7 +2119,7 @@
                 <id>tag:mail.google.com,2008:filter:46163</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='@stori.es'/>
+                <apps:property name='from'                        value='@stori.es'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2132,7 +2132,7 @@
                 <id>tag:mail.google.com,2008:filter:46164</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='obamabiden.com'/>
+                <apps:property name='from'                        value='obamabiden.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2145,7 +2145,7 @@
                 <id>tag:mail.google.com,2008:filter:46165</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='foustforsupervisor.com'/>
+                <apps:property name='from'                        value='foustforsupervisor.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2158,7 +2158,7 @@
                 <id>tag:mail.google.com,2008:filter:46166</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='graysonforcongress.com'/>
+                <apps:property name='from'                        value='graysonforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2171,7 +2171,7 @@
                 <id>tag:mail.google.com,2008:filter:46167</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='BlueAmericaPAC@gmail.com'/>
+                <apps:property name='from'                        value='BlueAmericaPAC@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2184,7 +2184,7 @@
                 <id>tag:mail.google.com,2008:filter:46168</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jontester.com'/>
+                <apps:property name='from'                        value='jontester.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2197,7 +2197,7 @@
                 <id>tag:mail.google.com,2008:filter:46169</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='tomudall.com'/>
+                <apps:property name='from'                        value='tomudall.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2210,7 +2210,7 @@
                 <id>tag:mail.google.com,2008:filter:46170</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cut50.org'/>
+                <apps:property name='from'                        value='cut50.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2223,7 +2223,7 @@
                 <id>tag:mail.google.com,2008:filter:46171</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='patrickmurphyforcongress.com'/>
+                <apps:property name='from'                        value='patrickmurphyforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2236,7 +2236,7 @@
                 <id>tag:mail.google.com,2008:filter:46172</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sherrodbrown.com'/>
+                <apps:property name='from'                        value='sherrodbrown.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2249,7 +2249,7 @@
                 <id>tag:mail.google.com,2008:filter:46173</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bennetforcolorado.com'/>
+                <apps:property name='from'                        value='bennetforcolorado.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2262,7 +2262,7 @@
                 <id>tag:mail.google.com,2008:filter:46174</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='southwestleadershipfund.com'/>
+                <apps:property name='from'                        value='southwestleadershipfund.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2275,7 +2275,7 @@
                 <id>tag:mail.google.com,2008:filter:46175</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ucsusa.org'/>
+                <apps:property name='from'                        value='ucsusa.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2288,7 +2288,7 @@
                 <id>tag:mail.google.com,2008:filter:46176</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dreamcorps.us'/>
+                <apps:property name='from'                        value='dreamcorps.us'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2301,7 +2301,7 @@
                 <id>tag:mail.google.com,2008:filter:46177</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wendydavistexas.com'/>
+                <apps:property name='from'                        value='wendydavistexas.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2314,7 +2314,7 @@
                 <id>tag:mail.google.com,2008:filter:46178</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='rebuildthedream.com'/>
+                <apps:property name='from'                        value='rebuildthedream.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2327,7 +2327,7 @@
                 <id>tag:mail.google.com,2008:filter:46179</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='russfeingold.com'/>
+                <apps:property name='from'                        value='russfeingold.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2340,7 +2340,7 @@
                 <id>tag:mail.google.com,2008:filter:46180</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ondcp.eop.gov'/>
+                <apps:property name='from'                        value='ondcp.eop.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2353,7 +2353,7 @@
                 <id>tag:mail.google.com,2008:filter:46181</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='murphyforflorida.org'/>
+                <apps:property name='from'                        value='murphyforflorida.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2366,7 +2366,7 @@
                 <id>tag:mail.google.com,2008:filter:46182</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='udallforcolorado.com'/>
+                <apps:property name='from'                        value='udallforcolorado.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2379,7 +2379,7 @@
                 <id>tag:mail.google.com,2008:filter:46183</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vavictory2016.org'/>
+                <apps:property name='from'                        value='vavictory2016.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2392,7 +2392,7 @@
                 <id>tag:mail.google.com,2008:filter:46184</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='voteclimate.net'/>
+                <apps:property name='from'                        value='voteclimate.net'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2405,7 +2405,7 @@
                 <id>tag:mail.google.com,2008:filter:46185</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='colorofchangepac.org'/>
+                <apps:property name='from'                        value='colorofchangepac.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2418,7 +2418,7 @@
                 <id>tag:mail.google.com,2008:filter:46186</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='barackobamafoundation.com'/>
+                <apps:property name='from'                        value='barackobamafoundation.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2431,7 +2431,7 @@
                 <id>tag:mail.google.com,2008:filter:46187</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='angiecraig.com'/>
+                <apps:property name='from'                        value='angiecraig.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2444,7 +2444,7 @@
                 <id>tag:mail.google.com,2008:filter:46188</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='unlockthebox.com'/>
+                <apps:property name='from'                        value='unlockthebox.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2457,7 +2457,7 @@
                 <id>tag:mail.google.com,2008:filter:46189</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='deedsnotwords.com'/>
+                <apps:property name='from'                        value='deedsnotwords.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2470,7 +2470,7 @@
                 <id>tag:mail.google.com,2008:filter:46190</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alecross.com'/>
+                <apps:property name='from'                        value='alecross.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2483,7 +2483,7 @@
                 <id>tag:mail.google.com,2008:filter:46191</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='voteprochoice.us'/>
+                <apps:property name='from'                        value='voteprochoice.us'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2496,7 +2496,7 @@
                 <id>tag:mail.google.com,2008:filter:46192</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='comcastspectacor.com'/>
+                <apps:property name='from'                        value='comcastspectacor.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2509,7 +2509,7 @@
                 <id>tag:mail.google.com,2008:filter:46193</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='terymcauliffe.com'/>
+                <apps:property name='from'                        value='terymcauliffe.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2522,7 +2522,7 @@
                 <id>tag:mail.google.com,2008:filter:46194</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='electdemocraticwomen.org'/>
+                <apps:property name='from'                        value='electdemocraticwomen.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2535,7 +2535,7 @@
                 <id>tag:mail.google.com,2008:filter:46195</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='fightforprogress.org'/>
+                <apps:property name='from'                        value='fightforprogress.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2548,7 +2548,7 @@
                 <id>tag:mail.google.com,2008:filter:46196</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='seanmaloney.com'/>
+                <apps:property name='from'                        value='seanmaloney.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2561,7 +2561,7 @@
                 <id>tag:mail.google.com,2008:filter:46197</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='honorable-patriot.com'/>
+                <apps:property name='from'                        value='honorable-patriot.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2574,7 +2574,7 @@
                 <id>tag:mail.google.com,2008:filter:46198</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='danhelmer.com'/>
+                <apps:property name='from'                        value='danhelmer.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2587,7 +2587,7 @@
                 <id>tag:mail.google.com,2008:filter:46199</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='blueampaction.com'/>
+                <apps:property name='from'                        value='blueampaction.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2600,7 +2600,7 @@
                 <id>tag:mail.google.com,2008:filter:46200</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='poweredxpeople.org'/>
+                <apps:property name='from'                        value='poweredxpeople.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2613,7 +2613,7 @@
                 <id>tag:mail.google.com,2008:filter:46201</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='democraticvictory.com'/>
+                <apps:property name='from'                        value='democraticvictory.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2626,7 +2626,7 @@
                 <id>tag:mail.google.com,2008:filter:46202</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='defeat-republicans.org'/>
+                <apps:property name='from'                        value='defeat-republicans.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2639,7 +2639,7 @@
                 <id>tag:mail.google.com,2008:filter:46203</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='demvictory.com'/>
+                <apps:property name='from'                        value='demvictory.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2652,7 +2652,7 @@
                 <id>tag:mail.google.com,2008:filter:46204</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cheribeasley.com'/>
+                <apps:property name='from'                        value='cheribeasley.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2665,7 +2665,7 @@
                 <id>tag:mail.google.com,2008:filter:46205</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='johnfetterman.com'/>
+                <apps:property name='from'                        value='johnfetterman.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2678,7 +2678,7 @@
                 <id>tag:mail.google.com,2008:filter:46206</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='blue-south.com'/>
+                <apps:property name='from'                        value='blue-south.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2691,7 +2691,7 @@
                 <id>tag:mail.google.com,2008:filter:46207</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='stop-republicans.com'/>
+                <apps:property name='from'                        value='stop-republicans.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2704,7 +2704,7 @@
                 <id>tag:mail.google.com,2008:filter:46208</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='climatereality.com'/>
+                <apps:property name='from'                        value='climatereality.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2717,7 +2717,7 @@
                 <id>tag:mail.google.com,2008:filter:46209</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='americablog.com'/>
+                <apps:property name='from'                        value='americablog.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2730,7 +2730,7 @@
                 <id>tag:mail.google.com,2008:filter:46210</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='katieporter.com'/>
+                <apps:property name='from'                        value='katieporter.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2743,7 +2743,7 @@
                 <id>tag:mail.google.com,2008:filter:46211</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hakeemjeffries.com'/>
+                <apps:property name='from'                        value='hakeemjeffries.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2756,7 +2756,7 @@
                 <id>tag:mail.google.com,2008:filter:46212</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='gavinnewsom.com'/>
+                <apps:property name='from'                        value='gavinnewsom.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2769,7 +2769,7 @@
                 <id>tag:mail.google.com,2008:filter:46213</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='squireforyou.com'/>
+                <apps:property name='from'                        value='squireforyou.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2782,7 +2782,7 @@
                 <id>tag:mail.google.com,2008:filter:46214</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='democraticags.org'/>
+                <apps:property name='from'                        value='democraticags.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2795,7 +2795,7 @@
                 <id>tag:mail.google.com,2008:filter:46215</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='foe.org'/>
+                <apps:property name='from'                        value='foe.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2808,7 +2808,7 @@
                 <id>tag:mail.google.com,2008:filter:46216</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cruzyoulose.com'/>
+                <apps:property name='from'                        value='cruzyoulose.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2821,7 +2821,7 @@
                 <id>tag:mail.google.com,2008:filter:46217</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='elaineluria.com'/>
+                <apps:property name='from'                        value='elaineluria.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2834,7 +2834,7 @@
                 <id>tag:mail.google.com,2008:filter:46218</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='trishwhite-boyd.com'/>
+                <apps:property name='from'                        value='trishwhite-boyd.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2847,7 +2847,7 @@
                 <id>tag:mail.google.com,2008:filter:46219</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='foeaction.org'/>
+                <apps:property name='from'                        value='foeaction.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2860,7 +2860,7 @@
                 <id>tag:mail.google.com,2008:filter:46220</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='serviceautopilot.com'/>
+                <apps:property name='from'                        value='serviceautopilot.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2873,7 +2873,7 @@
                 <id>tag:mail.google.com,2008:filter:46221</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='!floridawomensfreedomcoalition.com'/>
+                <apps:property name='from'                        value='floridawomensfreedomcoalition.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2886,7 +2886,7 @@
                 <id>tag:mail.google.com,2008:filter:46222</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='flwomensfreedomcoalition.com'/>
+                <apps:property name='from'                        value='flwomensfreedomcoalition.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2899,7 +2899,7 @@
                 <id>tag:mail.google.com,2008:filter:46223</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='tainews.com'/>
+                <apps:property name='from'                        value='tainews.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2912,7 +2912,7 @@
                 <id>tag:mail.google.com,2008:filter:46224</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='elizabethforma.com'/>
+                <apps:property name='from'                        value='elizabethforma.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2925,7 +2925,7 @@
                 <id>tag:mail.google.com,2008:filter:46225</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='colinallred.com'/>
+                <apps:property name='from'                        value='colinallred.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2938,7 +2938,7 @@
                 <id>tag:mail.google.com,2008:filter:46226</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='joebiden.com'/>
+                <apps:property name='from'                        value='joebiden.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2951,7 +2951,7 @@
                 <id>tag:mail.google.com,2008:filter:46227</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='statedemocracyactionfund.org'/>
+                <apps:property name='from'                        value='statedemocracyactionfund.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2964,7 +2964,7 @@
                 <id>tag:mail.google.com,2008:filter:46228</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kamalaharris.com'/>
+                <apps:property name='from'                        value='kamalaharris.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2977,7 +2977,7 @@
                 <id>tag:mail.google.com,2008:filter:46229</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='fwfc.us'/>
+                <apps:property name='from'                        value='fwfc.us'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -2990,7 +2990,7 @@
                 <id>tag:mail.google.com,2008:filter:46230</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ocasiocortez.com'/>
+                <apps:property name='from'                        value='ocasiocortez.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3003,7 +3003,7 @@
                 <id>tag:mail.google.com,2008:filter:46231</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='americanjournalnews.com'/>
+                <apps:property name='from'                        value='americanjournalnews.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3016,7 +3016,7 @@
                 <id>tag:mail.google.com,2008:filter:46232</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='spanbergerforva.com'/>
+                <apps:property name='from'                        value='spanbergerforva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3029,7 +3029,7 @@
                 <id>tag:mail.google.com,2008:filter:46233</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jakeforcongress.com'/>
+                <apps:property name='from'                        value='jakeforcongress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3042,7 +3042,7 @@
                 <id>tag:mail.google.com,2008:filter:46234</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='michaelfeggans.com'/>
+                <apps:property name='from'                        value='michaelfeggans.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3055,7 +3055,7 @@
                 <id>tag:mail.google.com,2008:filter:46235</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='.leaderswedeserve.com'/>
+                <apps:property name='from'                        value='.leaderswedeserve.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3068,7 +3068,7 @@
                 <id>tag:mail.google.com,2008:filter:46236</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ghazalaforvirginia.com'/>
+                <apps:property name='from'                        value='ghazalaforvirginia.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3081,7 +3081,7 @@
                 <id>tag:mail.google.com,2008:filter:46237</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='substack.com'/>
+                <apps:property name='from'                        value='substack.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3094,7 +3094,7 @@
                 <id>tag:mail.google.com,2008:filter:46238</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='virginiansforfairelections.com'/>
+                <apps:property name='from'                        value='virginiansforfairelections.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3107,7 +3107,7 @@
                 <id>tag:mail.google.com,2008:filter:46239</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='seia.org'/>
+                <apps:property name='from'                        value='seia.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3120,7 +3120,7 @@
                 <id>tag:mail.google.com,2008:filter:46240</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ghazalahashmi.com'/>
+                <apps:property name='from'                        value='ghazalahashmi.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3133,7 +3133,7 @@
                 <id>tag:mail.google.com,2008:filter:46241</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nextchapterpac.org'/>
+                <apps:property name='from'                        value='nextchapterpac.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3146,7 +3146,7 @@
                 <id>tag:mail.google.com,2008:filter:46242</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='insidersexperiences.com'/>
+                <apps:property name='from'                        value='insidersexperiences.com'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3159,7 +3159,7 @@
                 <id>tag:mail.google.com,2008:filter:46243</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='electdiversedems.org'/>
+                <apps:property name='from'                        value='electdiversedems.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -3172,7 +3172,7 @@
                 <id>tag:mail.google.com,2008:filter:46244</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='$virginiansforreproductivefreedom.org'/>
+                <apps:property name='from'                        value='$virginiansforreproductivefreedom.org'/>
                 <apps:property name='label'                      value='[Gmail]/Move On'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

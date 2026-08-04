@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:70001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='statefarm.com'/>
+                <apps:property name='from'                        value='statefarm.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:70002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='statefarminfo.com'/>
+                <apps:property name='from'                        value='statefarminfo.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:70003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lynxservices.com'/>
+                <apps:property name='from'                        value='lynxservices.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:70004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='statefarmclaims.com'/>
+                <apps:property name='from'                        value='statefarmclaims.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:70005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='contentscollaboration.com'/>
+                <apps:property name='from'                        value='contentscollaboration.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:70006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='digitalpayouts.com'/>
+                <apps:property name='from'                        value='digitalpayouts.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:70007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='statefarm@express.medallia.com'/>
+                <apps:property name='from'                        value='statefarm@express.medallia.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:70008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='statefarmservice.com'/>
+                <apps:property name='from'                        value='statefarmservice.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:70009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='likeagoodneighbor.com'/>
+                <apps:property name='from'                        value='likeagoodneighbor.com'/>
                 <apps:property name='label'                      value='[Gmail]/State Farm'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

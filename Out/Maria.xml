@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:42001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kittyzulu'/>
+                <apps:property name='from'                        value='kittyzulu'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:42002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kmurbanek'/>
+                <apps:property name='from'                        value='kmurbanek'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:42003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='teeshawhan'/>
+                <apps:property name='from'                        value='teeshawhan'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:42004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='karl.j.shawhan.civ@mail.mil'/>
+                <apps:property name='from'                        value='karl.j.shawhan.civ@mail.mil'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:42005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='terrigroshner@yahoo.com'/>
+                <apps:property name='from'                        value='terrigroshner@yahoo.com'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:42006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='tumblehill@aol.com'/>
+                <apps:property name='from'                        value='tumblehill@aol.com'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:42007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vikki631@aol.com'/>
+                <apps:property name='from'                        value='vikki631@aol.com'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:42008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dar16327@yahoo.com'/>
+                <apps:property name='from'                        value='dar16327@yahoo.com'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:42009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='Vikki.Brown@Caplugs.com'/>
+                <apps:property name='from'                        value='Vikki.Brown@Caplugs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:42010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='shawhan9@gmail.com'/>
+                <apps:property name='from'                        value='shawhan9@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Maria'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

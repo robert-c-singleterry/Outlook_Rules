@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:35001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='myidcare.com'/>
+                <apps:property name='from'                        value='myidcare.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:35002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='allclearid.com'/>
+                <apps:property name='from'                        value='allclearid.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:35003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='truecredit.com'/>
+                <apps:property name='from'                        value='truecredit.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:35004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='security-forum.net'/>
+                <apps:property name='from'                        value='security-forum.net'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:35005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='idexpertscorp.com'/>
+                <apps:property name='from'                        value='idexpertscorp.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:35006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='experian.com'/>
+                <apps:property name='from'                        value='experian.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:35007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='infoarmor.com'/>
+                <apps:property name='from'                        value='infoarmor.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:35008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='csid.com'/>
+                <apps:property name='from'                        value='csid.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:35009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='equifax.com'/>
+                <apps:property name='from'                        value='equifax.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:35010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='.idx.us'/>
+                <apps:property name='from'                        value='.idx.us'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:35011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='transunion.com'/>
+                <apps:property name='from'                        value='transunion.com'/>
                 <apps:property name='label'                      value='[Gmail]/ID Experts'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

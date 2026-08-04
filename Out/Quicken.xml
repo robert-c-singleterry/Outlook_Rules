@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:56001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='quicken.com'/>
+                <apps:property name='from'                        value='quicken.com'/>
                 <apps:property name='label'                      value='[Gmail]/Quicken'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:56002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='intuit.com'/>
+                <apps:property name='from'                        value='intuit.com'/>
                 <apps:property name='label'                      value='[Gmail]/Quicken'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:56003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='rnmk.com'/>
+                <apps:property name='from'                        value='rnmk.com'/>
                 <apps:property name='label'                      value='[Gmail]/Quicken'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

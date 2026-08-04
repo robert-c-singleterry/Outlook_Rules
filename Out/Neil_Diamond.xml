@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:49001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='NeilDiamond'/>
+                <apps:property name='from'                        value='NeilDiamond'/>
                 <apps:property name='label'                      value='[Gmail]/Neil Diamond'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,20 @@
                 <id>tag:mail.google.com,2008:filter:49002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='Neil.diamond'/>
+                <apps:property name='from'                        value='Neil.diamond'/>
+                <apps:property name='label'                      value='[Gmail]/Neil Diamond'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:49003</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='subject'                        value='Neil Diamond'/>
                 <apps:property name='label'                      value='[Gmail]/Neil Diamond'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:49004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='umusic-online.com'/>
+                <apps:property name='from'                        value='umusic-online.com'/>
                 <apps:property name='label'                      value='[Gmail]/Neil Diamond'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:49005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='route.com'/>
+                <apps:property name='from'                        value='route.com'/>
                 <apps:property name='label'                      value='[Gmail]/Neil Diamond'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:49006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='abeautifulnoisethemusical.com'/>
+                <apps:property name='from'                        value='abeautifulnoisethemusical.com'/>
                 <apps:property name='label'                      value='[Gmail]/Neil Diamond'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

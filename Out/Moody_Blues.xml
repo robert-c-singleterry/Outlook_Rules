@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:45001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='moodybluestoday.com'/>
+                <apps:property name='from'                        value='moodybluestoday.com'/>
                 <apps:property name='label'                      value='[Gmail]/Moody Blues'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:45002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='events2email.com'/>
+                <apps:property name='from'                        value='events2email.com'/>
                 <apps:property name='label'                      value='[Gmail]/Moody Blues'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

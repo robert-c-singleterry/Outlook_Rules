@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:10001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='reservebar.com'/>
+                <apps:property name='from'                        value='reservebar.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:10002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wsjwine.com'/>
+                <apps:property name='from'                        value='wsjwine.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:10003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='totalwine.com'/>
+                <apps:property name='from'                        value='totalwine.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:10004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='virginiawine.org'/>
+                <apps:property name='from'                        value='virginiawine.org'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:10005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bonvivantmarket.ccsend.com'/>
+                <apps:property name='from'                        value='bonvivantmarket.ccsend.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:10006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pb06.wixshoutout.com'/>
+                <apps:property name='from'                        value='pb06.wixshoutout.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:10007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='abc.virginia.gov'/>
+                <apps:property name='from'                        value='abc.virginia.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:10008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='inmomentfeedback.com'/>
+                <apps:property name='from'                        value='inmomentfeedback.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:10009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pb06.ascendbywix.com'/>
+                <apps:property name='from'                        value='pb06.ascendbywix.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:10010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='thewinecellarshops.com'/>
+                <apps:property name='from'                        value='thewinecellarshops.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:10011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wsjwine-winecellar.com'/>
+                <apps:property name='from'                        value='wsjwine-winecellar.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:10012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wordpress.com'/>
+                <apps:property name='from'                        value='wordpress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:10013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wharfhillbrewingco@'/>
+                <apps:property name='from'                        value='wharfhillbrewingco@'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:10014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='questionscentral.com'/>
+                <apps:property name='from'                        value='questionscentral.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:10015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bonvivant@charterinternet.com'/>
+                <apps:property name='from'                        value='bonvivant@charterinternet.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:10016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bonvivantmarket.com'/>
+                <apps:property name='from'                        value='bonvivantmarket.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -221,7 +221,7 @@
                 <id>tag:mail.google.com,2008:filter:10017</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bronto.com'/>
+                <apps:property name='from'                        value='bronto.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -234,7 +234,7 @@
                 <id>tag:mail.google.com,2008:filter:10018</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='directwines.com'/>
+                <apps:property name='from'                        value='directwines.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -247,7 +247,7 @@
                 <id>tag:mail.google.com,2008:filter:10019</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vivino.com'/>
+                <apps:property name='from'                        value='vivino.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -260,7 +260,7 @@
                 <id>tag:mail.google.com,2008:filter:10020</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sg.triggeredemailservice.com'/>
+                <apps:property name='from'                        value='sg.triggeredemailservice.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -273,7 +273,7 @@
                 <id>tag:mail.google.com,2008:filter:10021</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='robert.william.king@gmail.com'/>
+                <apps:property name='from'                        value='robert.william.king@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -286,7 +286,7 @@
                 <id>tag:mail.google.com,2008:filter:10022</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='virginiaabc.com'/>
+                <apps:property name='from'                        value='virginiaabc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -299,7 +299,7 @@
                 <id>tag:mail.google.com,2008:filter:10023</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='blackwellswines.com'/>
+                <apps:property name='from'                        value='blackwellswines.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -312,7 +312,7 @@
                 <id>tag:mail.google.com,2008:filter:10024</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='&mike23430-yahoo.com@shared1.ccsend.com'/>
+                <apps:property name='from'                        value='mike23430-yahoo.com@shared1.ccsend.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -325,7 +325,7 @@
                 <id>tag:mail.google.com,2008:filter:10025</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mike23430+yahoo.com@ccsend.com'/>
+                <apps:property name='from'                        value='mike23430+yahoo.com@ccsend.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -338,7 +338,7 @@
                 <id>tag:mail.google.com,2008:filter:10026</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='barboursvillewine.com'/>
+                <apps:property name='from'                        value='barboursvillewine.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -351,7 +351,7 @@
                 <id>tag:mail.google.com,2008:filter:10027</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pb06.wixemails.com'/>
+                <apps:property name='from'                        value='pb06.wixemails.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -364,7 +364,7 @@
                 <id>tag:mail.google.com,2008:filter:10028</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wsjwine.narvar.com'/>
+                <apps:property name='from'                        value='wsjwine.narvar.com'/>
                 <apps:property name='label'                      value='[Gmail]/Beer-Wine-Liquior'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

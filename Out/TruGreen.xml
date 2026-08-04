@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:77001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='trugreen.com'/>
+                <apps:property name='from'                        value='trugreen.com'/>
                 <apps:property name='label'                      value='[Gmail]/TruGreen'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:77002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='trugreenreview.com'/>
+                <apps:property name='from'                        value='trugreenreview.com'/>
                 <apps:property name='label'                      value='[Gmail]/TruGreen'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:77003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sales-exec.net'/>
+                <apps:property name='from'                        value='sales-exec.net'/>
                 <apps:property name='label'                      value='[Gmail]/TruGreen'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:77004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='listen360.com'/>
+                <apps:property name='from'                        value='listen360.com'/>
                 <apps:property name='label'                      value='[Gmail]/TruGreen'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:77005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='trugreenmail.com'/>
+                <apps:property name='from'                        value='trugreenmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/TruGreen'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:77006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='trugreen-survey.com'/>
+                <apps:property name='from'                        value='trugreen-survey.com'/>
                 <apps:property name='label'                      value='[Gmail]/TruGreen'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

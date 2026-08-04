@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:37001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lowes.com'/>
+                <apps:property name='from'                        value='lowes.com'/>
                 <apps:property name='label'                      value='[Gmail]/Lowes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:37002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lowes@express.medallia.com'/>
+                <apps:property name='from'                        value='lowes@express.medallia.com'/>
                 <apps:property name='label'                      value='[Gmail]/Lowes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:37003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lowesprotectionplus.com'/>
+                <apps:property name='from'                        value='lowesprotectionplus.com'/>
                 <apps:property name='label'                      value='[Gmail]/Lowes'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

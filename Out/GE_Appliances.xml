@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:28001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='geappliances.com'/>
+                <apps:property name='from'                        value='geappliances.com'/>
                 <apps:property name='label'                      value='[Gmail]/GE Appliances'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:28002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='assurantserviceplans.com'/>
+                <apps:property name='from'                        value='assurantserviceplans.com'/>
                 <apps:property name='label'                      value='[Gmail]/GE Appliances'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:28003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='%ServiceProtectionAdvantageSupport.com'/>
+                <apps:property name='from'                        value='%ServiceProtectionAdvantageSupport.com'/>
                 <apps:property name='label'                      value='[Gmail]/GE Appliances'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:28004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='serviceprotectionadvantage.com'/>
+                <apps:property name='from'                        value='serviceprotectionadvantage.com'/>
                 <apps:property name='label'                      value='[Gmail]/GE Appliances'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:28005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='gestore.com'/>
+                <apps:property name='from'                        value='gestore.com'/>
                 <apps:property name='label'                      value='[Gmail]/GE Appliances'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:28006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='!geappliances@express.medallia.com'/>
+                <apps:property name='from'                        value='geappliances@express.medallia.com'/>
                 <apps:property name='label'                      value='[Gmail]/GE Appliances'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

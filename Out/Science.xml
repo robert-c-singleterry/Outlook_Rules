@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:61001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sciencefriday.com'/>
+                <apps:property name='from'                        value='sciencefriday.com'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:61002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='planetary.org'/>
+                <apps:property name='from'                        value='planetary.org'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:61003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='history.com'/>
+                <apps:property name='from'                        value='history.com'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:61004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kable.com'/>
+                <apps:property name='from'                        value='kable.com'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:61005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sciencenews.org'/>
+                <apps:property name='from'                        value='sciencenews.org'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:61006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='si.edu'/>
+                <apps:property name='from'                        value='si.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:61007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='xprize.org'/>
+                <apps:property name='from'                        value='xprize.org'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:61008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='scinews.org'/>
+                <apps:property name='from'                        value='scinews.org'/>
                 <apps:property name='label'                      value='[Gmail]/Science'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

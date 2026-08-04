@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:62001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='gpsx.net'/>
+                <apps:property name='from'                        value='gpsx.net'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:62002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alarmnet.com'/>
+                <apps:property name='from'                        value='alarmnet.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:62003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='email-honeywell.com'/>
+                <apps:property name='from'                        value='email-honeywell.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:62004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='guardianprotection.com'/>
+                <apps:property name='from'                        value='guardianprotection.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:62005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='onlinebiller.com'/>
+                <apps:property name='from'                        value='onlinebiller.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:62006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lookout.com'/>
+                <apps:property name='from'                        value='lookout.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:62007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='honeywellhome.com'/>
+                <apps:property name='from'                        value='honeywellhome.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:62008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='guardian-protection@'/>
+                <apps:property name='from'                        value='guardian-protection@'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:62009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='safesecurity.com'/>
+                <apps:property name='from'                        value='safesecurity.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:62010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='safepay@onlinebiller2.com'/>
+                <apps:property name='from'                        value='safepay@onlinebiller2.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:62011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='myalarmcenter.com'/>
+                <apps:property name='from'                        value='myalarmcenter.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:62012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='Monitronics.com'/>
+                <apps:property name='from'                        value='Monitronics.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:62013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='myalarmcenter1.com'/>
+                <apps:property name='from'                        value='myalarmcenter1.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:62014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='honeywell.com'/>
+                <apps:property name='from'                        value='honeywell.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:62015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='@echosign.com'/>
+                <apps:property name='from'                        value='@echosign.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:62016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mymoni.com'/>
+                <apps:property name='from'                        value='mymoni.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -221,7 +221,7 @@
                 <id>tag:mail.google.com,2008:filter:62017</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alarm.com'/>
+                <apps:property name='from'                        value='alarm.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -234,7 +234,7 @@
                 <id>tag:mail.google.com,2008:filter:62018</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='unitedpropertyassociates.com'/>
+                <apps:property name='from'                        value='unitedpropertyassociates.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -247,7 +247,7 @@
                 <id>tag:mail.google.com,2008:filter:62019</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mywaterfurnace.com'/>
+                <apps:property name='from'                        value='mywaterfurnace.com'/>
                 <apps:property name='label'                      value='[Gmail]/Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

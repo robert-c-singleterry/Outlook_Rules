@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:23001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='fcc.gov'/>
+                <apps:property name='from'                        value='fcc.gov'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:23002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='n4kss.net'/>
+                <apps:property name='from'                        value='n4kss.net'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:23003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sarsigncutter@gmail.com'/>
+                <apps:property name='from'                        value='sarsigncutter@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:23004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='faasafety.gov'/>
+                <apps:property name='from'                        value='faasafety.gov'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:23005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='stenbock.com'/>
+                <apps:property name='from'                        value='stenbock.com'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:23006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='arrl.net'/>
+                <apps:property name='from'                        value='arrl.net'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:23007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='Mark.Viers@centrahealth.com'/>
+                <apps:property name='from'                        value='Mark.Viers@centrahealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:23008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='flightprep.com'/>
+                <apps:property name='from'                        value='flightprep.com'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:23009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wa4rts@ntelos.net'/>
+                <apps:property name='from'                        value='wa4rts@ntelos.net'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:23010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bwheaton'/>
+                <apps:property name='from'                        value='bwheaton'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:23011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='donotcall.gov'/>
+                <apps:property name='from'                        value='donotcall.gov'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:23012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='faa.gov'/>
+                <apps:property name='from'                        value='faa.gov'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:23013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cfigroup.com'/>
+                <apps:property name='from'                        value='cfigroup.com'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:23014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='flyvirginia.com'/>
+                <apps:property name='from'                        value='flyvirginia.com'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:23015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='aweber.com'/>
+                <apps:property name='from'                        value='aweber.com'/>
                 <apps:property name='label'                      value='[Gmail]/FCC'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

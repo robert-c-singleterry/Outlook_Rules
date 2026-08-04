@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:82001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='iteris.com'/>
+                <apps:property name='from'                        value='iteris.com'/>
                 <apps:property name='label'                      value='[Gmail]/Va511'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:82002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='vdot.virginia.gov'/>
+                <apps:property name='from'                        value='vdot.virginia.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Va511'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:82003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='va511alert.com'/>
+                <apps:property name='from'                        value='va511alert.com'/>
                 <apps:property name='label'                      value='[Gmail]/Va511'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:82004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='meridian-enviro.com'/>
+                <apps:property name='from'                        value='meridian-enviro.com'/>
                 <apps:property name='label'                      value='[Gmail]/Va511'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

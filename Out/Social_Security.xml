@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:67001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ssa.gov'/>
+                <apps:property name='from'                        value='ssa.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Social Security'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

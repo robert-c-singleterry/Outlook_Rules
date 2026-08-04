@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:11001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bestbuy.com'/>
+                <apps:property name='from'                        value='bestbuy.com'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:11002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='geeksquad.com'/>
+                <apps:property name='from'                        value='geeksquad.com'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:11003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='geeksquad.assurant.com'/>
+                <apps:property name='from'                        value='geeksquad.assurant.com'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:11004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='info.accountonline.com'/>
+                <apps:property name='from'                        value='info.accountonline.com'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:11005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bestbuycard'/>
+                <apps:property name='from'                        value='bestbuycard'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:11006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bestbuy.accountonline.com'/>
+                <apps:property name='from'                        value='bestbuy.accountonline.com'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:11007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='citibank.com'/>
+                <apps:property name='from'                        value='citibank.com'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:11008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='geeksquadcares@us.confirmit.com'/>
+                <apps:property name='from'                        value='geeksquadcares@us.confirmit.com'/>
                 <apps:property name='label'                      value='[Gmail]/Best Buy'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

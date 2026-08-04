@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:48001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='donis-nga@cox.net'/>
+                <apps:property name='from'                        value='donis-nga@cox.net'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:48002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cypresscreekonline'/>
+                <apps:property name='from'                        value='cypresscreekonline'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:48003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='gbbayless@cox.net'/>
+                <apps:property name='from'                        value='gbbayless@cox.net'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:48004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alanfriz@cox.net'/>
+                <apps:property name='from'                        value='alanfriz@cox.net'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:48005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='lhartzheim@cox.net'/>
+                <apps:property name='from'                        value='lhartzheim@cox.net'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:48006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jrburley2nd@gmail.com'/>
+                <apps:property name='from'                        value='jrburley2nd@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:48007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='teesnap.com'/>
+                <apps:property name='from'                        value='teesnap.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:48008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nngolfclub.com'/>
+                <apps:property name='from'                        value='nngolfclub.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:48009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nnva.gov'/>
+                <apps:property name='from'                        value='nnva.gov'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:48010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='uptoparmanagement.com'/>
+                <apps:property name='from'                        value='uptoparmanagement.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:48011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mommaluck18@outlook.com'/>
+                <apps:property name='from'                        value='mommaluck18@outlook.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:48012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='jkayers@cox.net'/>
+                <apps:property name='from'                        value='jkayers@cox.net'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:48013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ogiba6@verizon.net'/>
+                <apps:property name='from'                        value='ogiba6@verizon.net'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:48014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='drutanoo@gmail.com'/>
+                <apps:property name='from'                        value='drutanoo@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:48015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='albert.abraham@merrick.com'/>
+                <apps:property name='from'                        value='albert.abraham@merrick.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:48016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pajb.jmb@gmail.com'/>
+                <apps:property name='from'                        value='pajb.jmb@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -221,7 +221,7 @@
                 <id>tag:mail.google.com,2008:filter:48017</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='donis-nga@outlook.com'/>
+                <apps:property name='from'                        value='donis-nga@outlook.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -234,7 +234,7 @@
                 <id>tag:mail.google.com,2008:filter:48018</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='donaldlsmith1946@gmail.com'/>
+                <apps:property name='from'                        value='donaldlsmith1946@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -247,7 +247,7 @@
                 <id>tag:mail.google.com,2008:filter:48019</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='williamtomek@gmail.com'/>
+                <apps:property name='from'                        value='williamtomek@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/NGA Golf'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

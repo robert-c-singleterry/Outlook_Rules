@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:69001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='startrek.online.com'/>
+                <apps:property name='from'                        value='startrek.online.com'/>
                 <apps:property name='label'                      value='[Gmail]/Star Trek'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

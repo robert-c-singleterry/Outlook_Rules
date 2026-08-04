@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:47001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='@customercenter.net'/>
+                <apps:property name='from'                        value='@customercenter.net'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:47002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mycheckfree.com'/>
+                <apps:property name='from'                        value='mycheckfree.com'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:47003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sweeps.customercenter.net'/>
+                <apps:property name='from'                        value='sweeps.customercenter.net'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:47004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='verify.customercenter.net'/>
+                <apps:property name='from'                        value='verify.customercenter.net'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

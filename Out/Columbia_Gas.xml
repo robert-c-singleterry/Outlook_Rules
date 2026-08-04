@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:17001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ColumbiaGasVA@nisource.com'/>
+                <apps:property name='from'                        value='ColumbiaGasVA@nisource.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:17002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='columbiagasva.com'/>
+                <apps:property name='from'                        value='columbiagasva.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:17003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='columbiagasfeedback.com'/>
+                <apps:property name='from'                        value='columbiagasfeedback.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:17004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nisource.com'/>
+                <apps:property name='from'                        value='nisource.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:17005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bidgely.com'/>
+                <apps:property name='from'                        value='bidgely.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:17006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='columbiagassurveys.com'/>
+                <apps:property name='from'                        value='columbiagassurveys.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:17007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='myenergyinsights.com'/>
+                <apps:property name='from'                        value='myenergyinsights.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:17008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='columbiagas.com'/>
+                <apps:property name='from'                        value='columbiagas.com'/>
                 <apps:property name='label'                      value='[Gmail]/Columbia Gas'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

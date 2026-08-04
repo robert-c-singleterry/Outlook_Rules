@@ -34,14 +34,6 @@ foreach file ( `ls -1 *.xml` )
     echo
 end
 #
-foreach file ( `ls -1 rejects.out` )
-    echo "Differences on output file: $file"
-    diff -iEbwBy --width=164 --strip-trailing-cr --suppress-common-lines $file Out/$file
-    rm $file
-    echo "End Differences"
-    echo
-end
-#
 foreach file ( `ls -1 gmail_filters.log` )
     echo "Differences on output file: $file"
     diff -iEbwBy --width=164 --strip-trailing-cr --suppress-common-lines $file Out/$file

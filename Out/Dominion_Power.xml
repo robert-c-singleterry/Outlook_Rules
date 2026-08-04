@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:22001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='domenergyvanceb.com'/>
+                <apps:property name='from'                        value='domenergyvanceb.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:22002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='domenergy.com'/>
+                <apps:property name='from'                        value='domenergy.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:22003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dom.com'/>
+                <apps:property name='from'                        value='dom.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:22004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='!dominionelectric.ebillservice.net'/>
+                <apps:property name='from'                        value='dominionelectric.ebillservice.net'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:22005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dominionenergy.com'/>
+                <apps:property name='from'                        value='dominionenergy.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:22006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dominionenergy.cp20.com'/>
+                <apps:property name='from'                        value='dominionenergy.cp20.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:22007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ebdompower.com'/>
+                <apps:property name='from'                        value='ebdompower.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:22008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ccdompower.com'/>
+                <apps:property name='from'                        value='ccdompower.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:22009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dominionenergyinfo.com'/>
+                <apps:property name='from'                        value='dominionenergyinfo.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:22010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='Customerinfo@DEVA.cp20.com'/>
+                <apps:property name='from'                        value='Customerinfo@DEVA.cp20.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:22011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='domenergyvanccc.com'/>
+                <apps:property name='from'                        value='domenergyvanccc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:22012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='&DoNotReplyDominionEnergy@paymentus.com'/>
+                <apps:property name='from'                        value='DoNotReplyDominionEnergy@paymentus.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:22013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='whiskerlabs.com'/>
+                <apps:property name='from'                        value='whiskerlabs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:22014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dominionenergysolutions.com'/>
+                <apps:property name='from'                        value='dominionenergysolutions.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:22015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='dominionenergyptr.com'/>
+                <apps:property name='from'                        value='dominionenergyptr.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:22016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='clearesult.com'/>
+                <apps:property name='from'                        value='clearesult.com'/>
                 <apps:property name='label'                      value='[Gmail]/Dominion Power'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

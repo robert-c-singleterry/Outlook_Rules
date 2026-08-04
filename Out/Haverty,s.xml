@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:31001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='synchronybank.com'/>
+                <apps:property name='from'                        value='synchronybank.com'/>
                 <apps:property name='label'                      value='[Gmail]/Haverty's'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:31002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='havertysfurniture'/>
+                <apps:property name='from'                        value='havertysfurniture'/>
                 <apps:property name='label'                      value='[Gmail]/Haverty's'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:31003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='havertys.com'/>
+                <apps:property name='from'                        value='havertys.com'/>
                 <apps:property name='label'                      value='[Gmail]/Haverty's'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:31004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='synchronyfinancial.com'/>
+                <apps:property name='from'                        value='synchronyfinancial.com'/>
                 <apps:property name='label'                      value='[Gmail]/Haverty's'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:31005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='gogecapital.com'/>
+                <apps:property name='from'                        value='gogecapital.com'/>
                 <apps:property name='label'                      value='[Gmail]/Haverty's'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:31006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='westernunionspeedpay.com'/>
+                <apps:property name='from'                        value='westernunionspeedpay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Haverty's'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

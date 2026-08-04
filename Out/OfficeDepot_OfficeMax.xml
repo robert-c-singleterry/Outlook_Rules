@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:51001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='officedepot.com'/>
+                <apps:property name='from'                        value='officedepot.com'/>
                 <apps:property name='label'                      value='[Gmail]/OfficeDepot OfficeMax'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:51002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='officemax.com'/>
+                <apps:property name='from'                        value='officemax.com'/>
                 <apps:property name='label'                      value='[Gmail]/OfficeDepot OfficeMax'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:51003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='officedepot@express.medallia.co'/>
+                <apps:property name='from'                        value='officedepot@express.medallia.co'/>
                 <apps:property name='label'                      value='[Gmail]/OfficeDepot OfficeMax'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

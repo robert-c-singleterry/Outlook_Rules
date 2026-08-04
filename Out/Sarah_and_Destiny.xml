@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:60001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='messaging.sprintpcs.com'/>
+                <apps:property name='from'                        value='messaging.sprintpcs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:60002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='ssweetpea1989@gmail.com'/>
+                <apps:property name='from'                        value='ssweetpea1989@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:60003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='location-sharing'/>
+                <apps:property name='from'                        value='location-sharing'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:60004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='boardleyd01@gmail.com'/>
+                <apps:property name='from'                        value='boardleyd01@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:60005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='scc.virginia.gov'/>
+                <apps:property name='from'                        value='scc.virginia.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:60006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mydays.club'/>
+                <apps:property name='from'                        value='mydays.club'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:60007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bacarter90@gmail.com'/>
+                <apps:property name='from'                        value='bacarter90@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:60008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='rcbc.edu'/>
+                <apps:property name='from'                        value='rcbc.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:60009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='rowan.edu'/>
+                <apps:property name='from'                        value='rowan.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:60010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='life360.com'/>
+                <apps:property name='from'                        value='life360.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:60011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='mom2bteddy0@yahoo.com'/>
+                <apps:property name='from'                        value='mom2bteddy0@yahoo.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:60012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sarah.n.monks@hotmail.com'/>
+                <apps:property name='from'                        value='sarah.n.monks@hotmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -169,7 +169,7 @@
                 <id>tag:mail.google.com,2008:filter:60013</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='hissweetpea61@yahoo.com'/>
+                <apps:property name='from'                        value='hissweetpea61@yahoo.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -182,7 +182,7 @@
                 <id>tag:mail.google.com,2008:filter:60014</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='kitten00@cox.net'/>
+                <apps:property name='from'                        value='kitten00@cox.net'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -195,7 +195,7 @@
                 <id>tag:mail.google.com,2008:filter:60015</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='statefoodsafety.com'/>
+                <apps:property name='from'                        value='statefoodsafety.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -208,7 +208,7 @@
                 <id>tag:mail.google.com,2008:filter:60016</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='snm2944@email.vccs.edu'/>
+                <apps:property name='from'                        value='snm2944@email.vccs.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -221,7 +221,7 @@
                 <id>tag:mail.google.com,2008:filter:60017</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='endicott.edu'/>
+                <apps:property name='from'                        value='endicott.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Sarah and Destiny'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

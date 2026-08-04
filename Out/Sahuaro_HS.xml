@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:59001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alumniclass.com'/>
+                <apps:property name='from'                        value='alumniclass.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:59002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='highschoolnetwork.net'/>
+                <apps:property name='from'                        value='highschoolnetwork.net'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:59003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='classcreator.net'/>
+                <apps:property name='from'                        value='classcreator.net'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:59004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alumniresearch.com'/>
+                <apps:property name='from'                        value='alumniresearch.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:59005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='classmates.com'/>
+                <apps:property name='from'                        value='classmates.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:59006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='carol.holly@tusd1.org'/>
+                <apps:property name='from'                        value='carol.holly@tusd1.org'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:59007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='harrisconnect.com'/>
+                <apps:property name='from'                        value='harrisconnect.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:59008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='graduateconnections.com'/>
+                <apps:property name='from'                        value='graduateconnections.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:59009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='alumniclassmail.com'/>
+                <apps:property name='from'                        value='alumniclassmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:59010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='sahuarohigh79@gmail.com'/>
+                <apps:property name='from'                        value='sahuarohigh79@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Sahuaro HS'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:84001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='whro.org'/>
+                <apps:property name='from'                        value='whro.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:84002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pbs.org'/>
+                <apps:property name='from'                        value='pbs.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:84003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='emediava.org'/>
+                <apps:property name='from'                        value='emediava.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:84004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='americanpublicmedia.org'/>
+                <apps:property name='from'                        value='americanpublicmedia.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:84005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='npr.org'/>
+                <apps:property name='from'                        value='npr.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:84006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='whro.net'/>
+                <apps:property name='from'                        value='whro.net'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:84007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='wamu.org'/>
+                <apps:property name='from'                        value='wamu.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:84008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='radioproject.org'/>
+                <apps:property name='from'                        value='radioproject.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:84009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='andrewstelzer@gmail.com'/>
+                <apps:property name='from'                        value='andrewstelzer@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:84010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='pbmedia.org'/>
+                <apps:property name='from'                        value='pbmedia.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:84011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='nova.wgbh.org'/>
+                <apps:property name='from'                        value='nova.wgbh.org'/>
                 <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

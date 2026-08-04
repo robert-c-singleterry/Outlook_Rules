@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:44001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='metlife-online.com'/>
+                <apps:property name='from'                        value='metlife-online.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:44002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='metnotices.com'/>
+                <apps:property name='from'                        value='metnotices.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:44003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='metlife-edelivery.com'/>
+                <apps:property name='from'                        value='metlife-edelivery.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:44004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='metlifenotifications.com'/>
+                <apps:property name='from'                        value='metlifenotifications.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:44005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='legalplans.com'/>
+                <apps:property name='from'                        value='legalplans.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:44006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='metlife-email.com'/>
+                <apps:property name='from'                        value='metlife-email.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:44007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='metlife.com'/>
+                <apps:property name='from'                        value='metlife.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:44008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='metlifeforms.com'/>
+                <apps:property name='from'                        value='metlifeforms.com'/>
                 <apps:property name='label'                      value='[Gmail]/Metlife'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

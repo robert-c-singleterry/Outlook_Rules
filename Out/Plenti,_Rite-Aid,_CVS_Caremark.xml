@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:54001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='riteaid.com'/>
+                <apps:property name='from'                        value='riteaid.com'/>
                 <apps:property name='label'                      value='[Gmail]/Plenti, Rite-Aid, CVS Caremark'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:54002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='plenti.com'/>
+                <apps:property name='from'                        value='plenti.com'/>
                 <apps:property name='label'                      value='[Gmail]/Plenti, Rite-Aid, CVS Caremark'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:54003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='CVSCaremarkRxAlerts.com'/>
+                <apps:property name='from'                        value='CVSCaremarkRxAlerts.com'/>
                 <apps:property name='label'                      value='[Gmail]/Plenti, Rite-Aid, CVS Caremark'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:54004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='qualtrics-survey.com'/>
+                <apps:property name='from'                        value='qualtrics-survey.com'/>
                 <apps:property name='label'                      value='[Gmail]/Plenti, Rite-Aid, CVS Caremark'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:54005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cvs.com'/>
+                <apps:property name='from'                        value='cvs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Plenti, Rite-Aid, CVS Caremark'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:54006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='cvs@express.medallia.com'/>
+                <apps:property name='from'                        value='cvs@express.medallia.com'/>
                 <apps:property name='label'                      value='[Gmail]/Plenti, Rite-Aid, CVS Caremark'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

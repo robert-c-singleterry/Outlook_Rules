@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:50001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='netgear.com'/>
+                <apps:property name='from'                        value='netgear.com'/>
                 <apps:property name='label'                      value='[Gmail]/Netgear'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:50002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='bitdefender.com'/>
+                <apps:property name='from'                        value='bitdefender.com'/>
                 <apps:property name='label'                      value='[Gmail]/Netgear'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

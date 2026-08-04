@@ -13,7 +13,7 @@
                 <id>tag:mail.google.com,2008:filter:89001</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='microsoft.com'/>
+                <apps:property name='from'                        value='microsoft.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -26,7 +26,7 @@
                 <id>tag:mail.google.com,2008:filter:89002</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='live.com'/>
+                <apps:property name='from'                        value='live.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -39,7 +39,7 @@
                 <id>tag:mail.google.com,2008:filter:89003</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='xbox.com'/>
+                <apps:property name='from'                        value='xbox.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -52,7 +52,7 @@
                 <id>tag:mail.google.com,2008:filter:89004</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='windowslivemail.com'/>
+                <apps:property name='from'                        value='windowslivemail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -65,7 +65,7 @@
                 <id>tag:mail.google.com,2008:filter:89005</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='itunes.com'/>
+                <apps:property name='from'                        value='itunes.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -78,7 +78,7 @@
                 <id>tag:mail.google.com,2008:filter:89006</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='driveragent.com'/>
+                <apps:property name='from'                        value='driveragent.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -91,7 +91,7 @@
                 <id>tag:mail.google.com,2008:filter:89007</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='esupport.com'/>
+                <apps:property name='from'                        value='esupport.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -104,7 +104,7 @@
                 <id>tag:mail.google.com,2008:filter:89008</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='office.com'/>
+                <apps:property name='from'                        value='office.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -117,7 +117,7 @@
                 <id>tag:mail.google.com,2008:filter:89009</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='microsoftemails.com'/>
+                <apps:property name='from'                        value='microsoftemails.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -130,7 +130,7 @@
                 <id>tag:mail.google.com,2008:filter:89010</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='microsoftonline.com'/>
+                <apps:property name='from'                        value='microsoftonline.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -143,7 +143,7 @@
                 <id>tag:mail.google.com,2008:filter:89011</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='onedrive.com'/>
+                <apps:property name='from'                        value='onedrive.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
@@ -156,7 +156,7 @@
                 <id>tag:mail.google.com,2008:filter:89012</id>
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
-                <apps:property name='From'                        value='microsoftsupport.com'/>
+                <apps:property name='from'                        value='microsoftsupport.com'/>
                 <apps:property name='label'                      value='[Gmail]/Xbox'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>

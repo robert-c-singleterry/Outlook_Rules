@@ -6,15 +6,12 @@ Contains
 !
   Module Procedure Write_Filters
 !
-     Integer(KIND=ikind)   :: LU, LUR, label, line, id, label_convert, first_index, last_index, first, last
-     Character(LEN=1024)   :: cnum
-     Character(LEN=102400) :: cline
+     Integer(KIND=ikind)         :: LU, LUR, label, line, id, label_convert, first_index, last_index, first, last, amp
+     Character(LEN=1024)         :: cnum
+     Character(LEN=Label_Length) :: tline
+     Character(LEN=102400)       :: cline
 !
      Success = .true.
-!
-! Find label factor
-!
-     Open ( newunit=LUR, file='rejects.out', status='replace' )
 !
 ! Find label factor
 !
@@ -30,7 +27,7 @@ Contains
 !
 ! Open the xml output file
 !
-        Open ( newunit=LU, file=GFD%Create_File_Name(label,'xml'), status='replace' )
+        Open ( newunit=LU, file=GFD%Create_File_Name(label,'xml'), status='replace', encoding='utf-8' )
 !
 ! Write the first constant lines (line=1 to line before {1}
 !
@@ -66,10 +63,6 @@ Contains
 !
         Do id = 1, GFD%FSD(label)%Number_From_Subjects
 !
-! Write to rejects if .not. From
-!
-           If ( GFD%FSD(label)%From(id) ) Then
-!
 ! Write <entry> to {2}-1
 !
               Do line = GFD%Entry_Start_Line, GFD%Substitute_Lines(2)-1
@@ -93,9 +86,13 @@ Contains
                  Write ( unit=LU, fmt='(a)' ) trim(GFD%Filters(line))
               End Do
 !
-! Write {3}
+! Write {3} - from/subject and from/subject string
 !
-              cnum = 'From'
+              If ( GFD%FSD(label)%From(id) ) Then
+                 cnum = 'from'
+              Else
+                 cnum = 'subject'
+              End If
               line = GFD%Substitute_Lines(3)
               first_index = index ( GFD%Filters(line), '{' ) - 1
               last_index  = index ( GFD%Filters(line), '}' ) + 1
@@ -107,14 +104,22 @@ Contains
               cline       = trim(cline) // trim(GFD%FSD(label)%From_Subjects(id)) // GFD%Filters(line)(last_index:last)
               Write ( unit=LU, fmt='(a)' ) trim(cline)
 !
-! Write {4}
+! Write {4} gmail label - change '&' to '&amp;'
 !
+              amp = index ( GFD%Labels(label), '&' )
+              If ( amp .gt. 0 ) Then
+                 tline = ''
+                 tline = GFD%Labels(label)(1:amp-1)
+                 tline = trim(tline) // '&amp;' // GFD%Labels(label)(amp+1:)
+              Else
+                 tline = trim(GFD%Labels(label))
+              End If
               line        = GFD%Substitute_Lines(4)
               first_index = index ( GFD%Filters(line), '{' ) - 1
               last_index  = index ( GFD%Filters(line), '}' ) + 1
               first       = 1
               last        = len_trim(GFD%Filters(line))
-              cline       = GFD%Filters(line)(first:first_index) // trim(GFD%Labels(label)) // GFD%Filters(line)(last_index:last)
+              cline       = GFD%Filters(line)(first:first_index) // trim(tline) // GFD%Filters(line)(last_index:last)
               Write ( unit=LU, fmt='(a)' ) trim(cline)
 !
 ! Write {4}+1 to </entry>
@@ -122,12 +127,6 @@ Contains
               Do line = GFD%Substitute_Lines(4)+1, GFD%Entry_End_Line
                  Write ( unit=LU, fmt='(a)' ) trim(GFD%Filters(line))
               End Do
-!
-! Write to rejects
-!
-           Else
-              Write ( unit=LUR, fmt='(4a)' ) 'Label = ', trim(GFD%Labels(label)), ' for Subject = ', trim(GFD%FSD(label)%From_Subjects(id))
-           End If
 !
 ! End of loop over the number of From/Subjects
 !
@@ -146,10 +145,6 @@ Contains
 ! End of loop over labels
 !
      End Do
-!
-! Close rejects file
-!
-     Close ( unit=LUR )
 !
   End    Procedure Write_Filters
 !
