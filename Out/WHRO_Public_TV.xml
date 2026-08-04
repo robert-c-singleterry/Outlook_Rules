@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+        <title>Mail Filters</title>
+        <id>tag:mail.google.com,2008:filters:84001,84002,84003,84004,84005,84006,84007,84008,84009,84010,84011</id>
+        <updated>2026-08-02T00:00:00Z</updated>
+        <author>
+                <name>Robert Singleterry</name>
+                <email>robert.c.singleterry@gmail.com</email>
+        </author>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84001</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='whro.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84002</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='pbs.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84003</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='emediava.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84004</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='americanpublicmedia.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84005</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='npr.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84006</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='whro.net'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84007</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='wamu.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84008</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='radioproject.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84009</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='andrewstelzer@gmail.com'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84010</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='pbmedia.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:84011</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='nova.wgbh.org'/>
+                <apps:property name='label'                      value='[Gmail]/WHRO Public TV'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+</feed>

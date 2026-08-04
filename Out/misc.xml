@@ -1,0 +1,1232 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+        <title>Mail Filters</title>
+        <id>tag:mail.google.com,2008:filters:91001,91002,91003,91004,91005,91006,91007,91008,91009,91010,91011,91012,91013,91014,91015,91016,91017,91018,91019,91020,91021,91022,91023,91024,91025,91026,91027,91028,91029,91030,91031,91032,91033,91034,91035,91036,91037,91038,91039,91040,91041,91042,91043,91044,91045,91046,91047,91048,91049,91050,91051,91052,91053,91054,91055,91056,91057,91058,91059,91060,91061,91062,91063,91064,91065,91066,91067,91068,91069,91070,91071,91072,91073,91074,91075,91076,91077,91078,91079,91080,91081,91082,91083,91084,91085,91086,91087,91088,91089,91090,91091,91092,91093,91094</id>
+        <updated>2026-08-02T00:00:00Z</updated>
+        <author>
+                <name>Robert Singleterry</name>
+                <email>robert.c.singleterry@gmail.com</email>
+        </author>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91001</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='gmacm.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91002</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='verizon.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91003</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='airamericaradio.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91004</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='tivo.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91005</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='samsedershow@gmail.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91006</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='GatewayFeedback@arraysg.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91007</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='mylife.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91008</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='keyringapp.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91009</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='KrisWeaveremail.net'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91010</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='aarthursj@aol.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91011</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='airtran.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91012</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='apple.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91013</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='charleys1980@aol.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91014</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='cherrytap.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91015</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='softwareshelf.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91016</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='handmark.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91017</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='klik.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91018</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='airtranweb.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91019</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='sync2it.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91020</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='eastwestr.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91021</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='Longandfoster.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91022</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='gsh.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91023</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='gmachs.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91024</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='nxr1.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91025</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='samsclub.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91026</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='myspace.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91027</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='ngmurphy.va@netzero.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91028</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='peninsulaymca.org'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91029</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='nationalcar.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91030</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='realtor.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91031</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='mongonet.net'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91032</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='teresasullivan.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91033</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='gemoney.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91034</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='custhelp.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91035</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='associawebsites.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91036</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='wellsfargofinancial.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91037</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='premierfitnessusa.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91038</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='HotSpot@t-com.de'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91039</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='hertz.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91040</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='efax.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91041</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='rleeermey.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91042</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='dessci.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91043</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='dailymotion.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91044</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='thrifty.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91045</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='yourdistinctdestinations.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91046</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='abjbwill@yahoo.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91047</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='nansemondrivergolfclub.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91048</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='t-mobile.net'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91049</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='r-tt.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91050</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='rebatetrack.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91051</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='usapromotionalcards.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91052</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='aa.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91053</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='smartbrief.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91054</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='citi.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91055</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='MAGELLANGPS.COM'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91056</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='movietickets.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91057</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='getsatisfaction.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91058</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='gmacm-4.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91059</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='mail-noreply@gmail.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91060</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='roxioemail.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91061</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='premierfitnessusa.ccsend.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91062</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='xilisoft.net'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91063</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='realage-privacypolicy.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91064</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='marketmetrix.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91065</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='surveysavvy.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91066</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='ifchukars.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91067</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='newtownemortgage.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91068</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='mary.v.bowker@us.army.mil'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91069</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='basspronews.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91070</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='killins.net'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91071</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='sendthisfile.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91072</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='WILLIAM.GIPSON@us.army.mil'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91073</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='susandonnerlawyer@hotmail.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91074</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='canadapost.postescanada.ca'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91075</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='lady_erica@hotmail.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91076</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='lonely.rose00@gmail.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91077</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='mortgagequestions.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91078</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='AlfaAIC.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91079</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='bankofamerica.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91080</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='ladyerica@ymail.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91081</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='icloud.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91082</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='unitedproperty.org'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91083</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='mortgagesvcs.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91084</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='fedweek.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91085</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='SHilton@isleofwightus.net'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91086</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='gwl.ca'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91087</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='!iTunesInAppPurchaseSettlement.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91088</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='shopsavvy.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91089</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='teresa@mri-ct.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91090</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='sally.c.wong@rbc.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91091</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='sunlife.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91092</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='@real.com'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91093</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='servicecanada.gc.ca'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter:91094</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='wtcsb.org'/>
+                <apps:property name='label'                      value='[Gmail]/misc'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+</feed>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+        <title>Mail Filters</title>
+        <id>tag:mail.google.com,2008:filters: 8001, 8002, 8003, 8004</id>
+        <updated>2026-08-02T00:00:00Z</updated>
+        <author>
+                <name>Robert Singleterry</name>
+                <email>robert.c.singleterry@gmail.com</email>
+        </author>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter: 8001</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='atlanticshoresusa.com'/>
+                <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&C'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter: 8002</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='servicetitan.com'/>
+                <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&C'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter: 8003</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='ashc@gmail.com'/>
+                <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&C'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+        <entry>
+                <category term='filter'></category>
+                <title>Mail Filter</title>
+                <id>tag:mail.google.com,2008:filter: 8004</id>
+                <updated>2026-08-02T00:00:00Z</updated>
+                <content></content>
+                <apps:property name='From'                        value='pricebook.digital'/>
+                <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&C'/>
+                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldArchive'              value='true'/>
+                <apps:property name='shouldNeverSpam'            value='true'/>
+                <apps:property name='shouldNeverMarkAsImportant' value='true'/>
+        </entry>
+</feed>

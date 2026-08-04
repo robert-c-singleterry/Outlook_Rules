@@ -104,10 +104,10 @@ Module outlook_rules_data_mod
        Logical                                     :: Success
      End Function Tag_Out_Words
 !
-     Module Function Write_Folders ( ORD, debug ) Result ( Success )
+     Module Function Write_Folders ( ORD, debug, write ) Result ( Success )
        Implicit None
        Class ( Outlook_Rules_Data ), Intent(inout) :: ORD
-       Logical, Optional                           :: debug
+       Logical, Optional                           :: debug, write
        Logical                                     :: Success
      End Function Write_Folders
 !

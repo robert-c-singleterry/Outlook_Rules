@@ -1,4 +1,4 @@
-name = "Outlook_Rules"
+name = "Outlook-rules_to_Gmail-filters"
 version = "0.0.1"
 license = "FREE"
 author = ["Robert Singleterry"]
@@ -10,8 +10,12 @@ name = "outlook_rules"
 source-dir = "app"
 main = "outlook_rules.f90"
 
+[[executable]]
+name = "gmail_filters"
+source-dir = "app"
+main = "gmail_filters.f90"
+
 [dependencies]
 kind_parameters  = { git = "git@gitlab.com:robert.singleterry-group/kind_parameters.git"  }
 cla              = { git = "git@gitlab.com:robert.singleterry-group/cla.git"              }
 strings          = { git = "git@gitlab.com:robert.singleterry-group/strings.git"          }
-

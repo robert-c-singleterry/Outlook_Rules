@@ -11,13 +11,19 @@ Contains
      Integer(KIND=ikind)        :: word, LU
      Character(LEN=Word_Length) :: Folder
      Character(LEN=1024)        :: FILE
-     Logical                    :: First, debug_flag
+     Logical                    :: First, debug_flag, write_flag
      Type ( String_Data )       :: SD
 !
      If ( Present(debug) ) Then
         debug_flag = debug
      Else
         debug_flag = .false.
+     End If
+!
+     If ( Present(write) ) Then
+        write_flag = write
+     Else
+        write_flag = .false.
      End If
 !
      Success = .true.
@@ -34,12 +40,13 @@ Contains
            If ( First ) Then
 !
               Folder = ORD%Out_Words(word)
-              FILE = 'Out/' // trim(Folder) // '.dat'
+              FILE = trim(Folder) // '.dat'
               FILE = Clean ( FILE )
               First = .false.
               If ( debug_flag ) Then
                  Write ( *, '(/,4a)' ) 'DEBUG: Opening ', trim(Folder), ' as file name ', trim(FILE)
-              Else
+              End If
+              If ( write_flag ) Then
                  Open ( newunit=LU, file=FILE, status='replace' )
                  Write ( LU, '(2a)' ) 'Folder = ', trim(Folder)
               End If
@@ -49,7 +56,8 @@ Contains
               First = .true.
               If ( debug_flag ) Then
                  Write ( *, '(4a)' ) 'DEBUG: Closing ', trim(Folder), ' as file name ', trim(FILE)
-              Else
+              End If
+              If ( write_flag ) Then
                  Close ( unit=LU )
               End If
 !
@@ -59,7 +67,8 @@ Contains
 !
            If ( debug_flag ) Then
               Write ( *, '(6a)' ) 'DEBUG: Writing ', trim(ORD%Out_Words(word)), ' for ', trim(Folder), ' in ', trim(FILE)
-           Else
+           End If
+           If ( write_flag ) Then
               Write ( unit=LU, fmt='(a)' ) trim(ORD%Out_Words(word))
            End If
 !

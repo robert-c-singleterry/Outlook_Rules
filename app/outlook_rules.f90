@@ -9,7 +9,7 @@ Program outlook_rules
 !
   Integer(KIND=ikind)         :: LU
   Character(LEN=1024)         :: FILE = 'Data/outlook_rules.rwz'
-  Logical                     :: debug = .false.
+  Logical                     :: debug = .true., write = .true.
   Type ( Outlook_Rules_Data ) :: ORD
 !
   Open ( newunit=LU, file=FILE, status='old' )
@@ -42,7 +42,7 @@ Program outlook_rules
      Error Stop "Tag_Out_Words failed"
   End If
 !
-  If ( .not. ORD%Write_Folders ( debug ) ) Then
+  If ( .not. ORD%Write_Folders ( debug, write ) ) Then
      Error Stop "Write_Folders failed"
   End If
 !
