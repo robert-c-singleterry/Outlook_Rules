@@ -62,6 +62,7 @@ Contains
         Read ( unit=LU, fmt='(a)' )
 !
 ! Read the line and determine if from or subject (' ' or '[' )
+!  if first character is '!', '&', or ''', then eliminate it
 !
         Do i = 1, GFD%FSD(label)%Number_From_Subjects
            Read ( unit=LU, fmt='(a)' ) GFD%FSD(label)%From_Subjects(i)
@@ -75,6 +76,9 @@ Contains
               GFD%FSD(label)%From_Subjects(i) = GFD%FSD(label)%From_Subjects(i)(2:)
            End If
            If ( index ( trim(GFD%FSD(label)%From_Subjects(i)), '!' ) .eq. 1 ) Then
+              GFD%FSD(label)%From_Subjects(i) = GFD%FSD(label)%From_Subjects(i)(2:)
+           End If
+           If ( index ( trim(GFD%FSD(label)%From_Subjects(i)), char(39) ) .eq. 1 ) Then
               GFD%FSD(label)%From_Subjects(i) = GFD%FSD(label)%From_Subjects(i)(2:)
            End If
         End Do
