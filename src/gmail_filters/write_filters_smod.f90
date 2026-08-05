@@ -6,9 +6,9 @@ Contains
 !
   Module Procedure Write_Filters
 !
-     Integer(KIND=ikind)         :: LU, LUR, label, line, id, label_convert, first_index, last_index, first, last, amp
+     Integer(KIND=ikind)         :: LU, LUR, label, line, id, label_convert, first_index, last_index, first, last, amp, quote, dquote
      Character(LEN=1024)         :: cnum
-     Character(LEN=Label_Length) :: tline
+     Character(LEN=Label_Length) :: tline, uline, vline
      Character(LEN=102400)       :: cline
 !
      Success = .true.
@@ -104,22 +104,38 @@ Contains
               cline       = trim(cline) // trim(GFD%FSD(label)%From_Subjects(id)) // GFD%Filters(line)(last_index:last)
               Write ( unit=LU, fmt='(a)' ) trim(cline)
 !
-! Write {4} gmail label - change '&' to '&amp;'
+! Write {4} gmail label - change '&' to '&amp;', ''' to '&apos;', '"' to '&quot;'
 !
-              amp = index ( GFD%Labels(label), '&' )
+              amp    = index ( GFD%Labels(label), char(38) )
               If ( amp .gt. 0 ) Then
                  tline = ''
-                 tline = GFD%Labels(label)(1:amp-1)
-                 tline = trim(tline) // '&amp;' // GFD%Labels(label)(amp+1:)
+                 tline = GFD%Labels(label)(1:amp-1) // '&amp;' // GFD%Labels(label)(amp+1:)
               Else
                  tline = trim(GFD%Labels(label))
               End If
+!
+              quote  = index ( tline, char(39) )
+              If ( quote .gt. 0 ) Then
+                 uline = ''
+                 uline = tline(1:quote-1) // '&apos;' // tline(quote+1:)
+              Else
+                 uline = trim(tline)
+              End If
+!
+              dquote = index ( GFD%Labels(label), char(34) )
+              If ( dquote .gt. 0 ) Then
+                 vline = ''
+                 vline = uline(1:dquote-1) // '&quot;' // uline(dquote+1:)
+              Else
+                 vline = trim(uline)
+              End If
+!
               line        = GFD%Substitute_Lines(4)
               first_index = index ( GFD%Filters(line), '{' ) - 1
               last_index  = index ( GFD%Filters(line), '}' ) + 1
               first       = 1
               last        = len_trim(GFD%Filters(line))
-              cline       = GFD%Filters(line)(first:first_index) // trim(tline) // GFD%Filters(line)(last_index:last)
+              cline       = GFD%Filters(line)(first:first_index) // trim(vline) // GFD%Filters(line)(last_index:last)
               Write ( unit=LU, fmt='(a)' ) trim(cline)
 !
 ! Write {4}+1 to </entry>
