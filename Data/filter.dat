@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='{3}'                        value='{3}'/>
                 <apps:property name='label'                      value='[Gmail]/{4}'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>

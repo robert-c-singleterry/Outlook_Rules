@@ -122,7 +122,7 @@ Contains
                  uline = trim(tline)
               End If
 !
-              dquote = index ( GFD%Labels(label), char(34) )
+              dquote = index ( uline, char(34) )
               If ( dquote .gt. 0 ) Then
                  vline = ''
                  vline = uline(1:dquote-1) // '&quot;' // uline(dquote+1:)

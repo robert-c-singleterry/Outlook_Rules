@@ -14,7 +14,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='onstar.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -27,7 +27,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='att-mail.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -40,7 +40,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='chevrolet.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -53,7 +53,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='OnstarSQS'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -66,7 +66,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='dealer-enews.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -79,7 +79,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='PriorityChevroletNewportNews'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -92,7 +92,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='Chevroletcx.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -105,7 +105,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='navupdates.navigation.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -118,7 +118,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='.ChevroletLoyalty@gmloyalty.myvehicle-email.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -131,7 +131,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='qemailserver.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -144,7 +144,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='generalmotors.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -157,7 +157,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='burston.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -170,7 +170,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='dmea1.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -183,7 +183,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='CaseyKia_at_CaseyKia.cmdlr.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -196,7 +196,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='dealer.reyrey.net'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -209,7 +209,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='caseykia.cmdlr.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -222,7 +222,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='ToyotaVoice.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -235,7 +235,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='knoxmoore@hotmail.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -248,7 +248,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='carfaxconsumer.net'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -261,7 +261,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='carfax.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -274,7 +274,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='toyotaelsettlement.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -287,7 +287,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='.gm.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -300,7 +300,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='@gm.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -313,7 +313,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='meetauto.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -326,7 +326,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='kiacommunication.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -339,7 +339,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='CaseyBMW.cmdlr.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -352,7 +352,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='gmloyalty.myvehicle-email.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -365,7 +365,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='onstarinsurance.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -378,7 +378,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='cadillac.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -391,7 +391,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='mypreferredkiadealer.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -404,7 +404,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='tesla.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -417,7 +417,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='toyota.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -430,7 +430,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='autoalert.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -443,7 +443,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='ezpassva.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -456,7 +456,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='chase.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -469,7 +469,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='qmerit.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -482,7 +482,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='caseyauto.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -495,7 +495,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='caseychevrolet.cmdlr.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -508,7 +508,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='courtesyvehicleagreement.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -521,7 +521,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='subaru.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -534,7 +534,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='caseychevy.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -547,7 +547,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='caseyimports.cmdlr.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -560,7 +560,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='caseysubaru.cmdlr.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -573,7 +573,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='#subarusolterraconnectedservices.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -586,7 +586,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='bfrc.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -599,7 +599,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='subarucareconnect.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -612,7 +612,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='subarucommunications.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -625,7 +625,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='identity.tylerportico.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -638,7 +638,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='CaseySubaru@cmdlr.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
@@ -651,7 +651,7 @@
                 <updated>2026-08-02T00:00:00Z</updated>
                 <content></content>
                 <apps:property name='from'                        value='subaru-survey.com'/>
-                <apps:property name='label'                      value='[Gmail]/Volt&amp; Highlander'/>
+                <apps:property name='label'                      value='[Gmail]/Volt &amp; Highlander'/>
                 <apps:property name='shouldMarkAsRead'           value='true'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
