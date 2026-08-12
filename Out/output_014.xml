@@ -748,7 +748,7 @@
 		<id>tag:mail.google.com,2008:filter:z0000001785944422912*0392639175759825822</id>
 		<updated>2026-08-10T18:43:23Z</updated>
 		<content></content>
-		<apps:property name='abutter' value='panameniabutterfly1@gmail.com'/>
+		<apps:property name='from' value='panameniabutterfly1@gmail.com'/>
 		<apps:property name='label' value='[Gmail]/Malikai'/>
 		<apps:property name='shouldMarkAsRead' value='false'/>
 		<apps:property name='shouldArchive' value='true'/>
