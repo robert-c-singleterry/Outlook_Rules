@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='from'                        value='smithfieldva.gov'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -28,7 +28,7 @@
                 <content></content>
                 <apps:property name='from'                        value='nngov.com'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -41,7 +41,7 @@
                 <content></content>
                 <apps:property name='from'                        value='officialpayments.com'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -54,7 +54,7 @@
                 <content></content>
                 <apps:property name='from'                        value='twai.gov'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -67,7 +67,7 @@
                 <content></content>
                 <apps:property name='from'                        value='isleofwightus.net'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -80,7 +80,7 @@
                 <content></content>
                 <apps:property name='from'                        value='tylerportico.com'/>
                 <apps:property name='label'                      value='[Gmail]/SmithfieldVA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>

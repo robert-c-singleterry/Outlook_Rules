@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='from'                        value='@customercenter.net'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -28,7 +28,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mycheckfree.com'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -41,7 +41,7 @@
                 <content></content>
                 <apps:property name='from'                        value='sweeps.customercenter.net'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -54,7 +54,7 @@
                 <content></content>
                 <apps:property name='from'                        value='verify.customercenter.net'/>
                 <apps:property name='label'                      value='[Gmail]/MyCheckFree'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>

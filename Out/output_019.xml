@@ -1,0 +1,1510 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+	<title>Mail Filters</title>
+<id>tag:mail.google.com,2008:filters:z0000001785946994842*5495898767584394067,z0000001785946995096*4424463466814001515,z0000001785946996435*2946476874934919196,z0000001785946997467*6367676948001185485,z0000001785946998302*4973114772628576534,z0000001785946999421*5696499584389813727,z0000001785947000177*7042986634056293916,z0000001785947000994*7612747030085073431,z0000001785947001895*5744168238357643660,z0000001785947002960*2313987523223098352,z0000001785947003574*6558289317361769516,z0000001785947024164*7146782868931940309,z0000001785947049293*6071577748292876589,z0000001785947049553*6894223223246082229,z0000001785947049867*6449531662605303208,z0000001785947050588*3644088902489743177,z0000001785947051613*8000896495868916163,z0000001785947052384*1521201570259893723,z0000001785947053365*0932694974713431517,z0000001785947053962*1952308581526238593,z0000001785947054865*7824217474511700864,z0000001785947055507*6430305124555251262,z0000001785947056466*7780632279587579653,z0000001785947057613*1810595425696981970,z0000001785947058487*0064172526147300210,z0000001785947059116*2518830684053787165,z0000001785947059580*3308730125431254112,z0000001785947060425*5395897079009547418,z0000001785947061397*6757259687262061486,z0000001785947062018*3618860036219538351,z0000001785947063285*2879453927020084199,z0000001785947064144*8976360924691301202,z0000001785947065211*6578832288769537140,z0000001785947065790*1166586940106665349,z0000001785947066822*9178059589431958658,z0000001785947067675*1200813393271772186,z0000001785947068865*5795206242254606159,z0000001785947069848*8386393075719969901,z0000001785947070839*7500638990189123711,z0000001785947071544*2547673572139052137,z0000001785947072716*0353579637593229187,z0000001785947073397*9024897963448172232,z0000001785947074278*5582192879300012581,z0000001785947075163*7463108345690697192,z0000001785947076408*4437790985892205212,z0000001785947077158*1205314277556848353,z0000001785947078445*4848949931126966506,z0000001785947079608*1703268561000183561,z0000001785947080763*2601663104615123457,z0000001785947081596*5402372164162724111,z0000001785947082719*6348785377339074540,z0000001785947083388*2899510406850748632,z0000001785947084283*8201460186366434494,z0000001785947085063*4303531886058563895,z0000001785947085959*0522099005466128728,z0000001785947086747*2209443744911734210,z0000001785947087801*2620018303721902546,z0000001785947088470*8309349429006897223,z0000001785947089499*0274329330141681466,z0000001785947089992*9111595996373338049,z0000001785947091025*1047198728158869302,z0000001785947091803*6941320432416485819,z0000001785947092695*6960972381316065029,z0000001785947093363*1596312680822639310,z0000001785947094188*3948395522251352836,z0000001785947095321*5958836922738432282,z0000001785947096380*5437547773771520050,z0000001785947097103*8525771262169083090,z0000001785947097947*7319621552087568949,z0000001785947098928*8877941310739712136,z0000001785947099927*0341595987131856786,z0000001785947100921*7730436319503684767,z0000001785947102012*2100083353642385692,z0000001785947102891*3539203611002369804,z0000001785947103900*7057583353835870648,z0000001785947104789*6353174155219264453,z0000001785947105612*6171692652683649300,z0000001785947131510*6565343018203010503,z0000001785947132553*2535620177929063761,z0000001785947133868*3073285030156981759,z0000001785947134715*1984399770719116290,z0000001785947135526*5595158918796288513,z0000001785947136378*5578754086832289427,z0000001785947137162*8744973020746254143,z0000001785947138041*8508648029215774179,z0000001785947138783*3161063293719690615,z0000001785947139887*8724694146328602966,z0000001785947140505*4947505865131985811,z0000001785947141264*2453411218114735648,z0000001785947142044*5988667058463733542,z0000001785947142788*5802752780359810122,z0000001785947143471*0827544313580055388,z0000001785947144280*6720411417286421453,z0000001785947145155*2233581041952403890,z0000001785947146189*3699631599258059081,z0000001785947146857*3225920239385121871,z0000001785947147827*8899415435698404950,z0000001785947148608*6631345481776366612,z0000001785947149694*7156334589526637643,z0000001785947150391*8543791319673236632,</id>
+	<updated>2026-01-01T00:00:00Z</updated>
+	<author>
+		<name>Robert Singleterry</name>
+		<email>robert.c.singleterry@gmail.com</email>
+	</author>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785946994842*5495898767584394067</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='live.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785946995096*4424463466814001515</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='xbox.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785946996435*2946476874934919196</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='windowslivemail.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785946997467*6367676948001185485</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='itunes.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785946998302*4973114772628576534</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='driveragent.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785946999421*5696499584389813727</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='esupport.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947000177*7042986634056293916</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='office.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947000994*7612747030085073431</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='microsoftemails.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947001895*5744168238357643660</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='microsoftonline.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947002960*2313987523223098352</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='onedrive.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947003574*6558289317361769516</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='microsoftsupport.com'/>
+		<apps:property name='label' value='[Gmail]/XBOX'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947024164*7146782868931940309</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='zillow.com'/>
+		<apps:property name='label' value='[Gmail]/Zillow'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947049293*6071577748292876589</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='gmacm.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947049553*6894223223246082229</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='verizon.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947049867*6449531662605303208</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='airamericaradio.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947050588*3644088902489743177</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='tivo.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947051613*8000896495868916163</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='samsedershow@gmail.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947052384*1521201570259893723</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='GatewayFeedback@arraysg.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947053365*0932694974713431517</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='mylife.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947053962*1952308581526238593</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='keyringapp.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947054865*7824217474511700864</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='KrisWeaveremail.net'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947055507*6430305124555251262</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='aarthursj@aol.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947056466*7780632279587579653</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='airtran.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947057613*1810595425696981970</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='apple.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947058487*0064172526147300210</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='charleys1980@aol.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947059116*2518830684053787165</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='cherrytap.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947059580*3308730125431254112</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='softwareshelf.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947060425*5395897079009547418</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='handmark.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947061397*6757259687262061486</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='klik.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947062018*3618860036219538351</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='airtranweb.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947063285*2879453927020084199</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='sync2it.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947064144*8976360924691301202</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='eastwestr.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947065211*6578832288769537140</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='Longandfoster.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947065790*1166586940106665349</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='gsh.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947066822*9178059589431958658</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='gmachs.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947067675*1200813393271772186</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='nxr1.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947068865*5795206242254606159</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='samsclub.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947069848*8386393075719969901</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='myspace.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947070839*7500638990189123711</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='ngmurphy.va@netzero.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947071544*2547673572139052137</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='peninsulaymca.org'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947072716*0353579637593229187</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='nationalcar.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947073397*9024897963448172232</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='realtor.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947074278*5582192879300012581</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='mongonet.net'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947075163*7463108345690697192</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='teresasullivan.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947076408*4437790985892205212</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='gemoney.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947077158*1205314277556848353</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='custhelp.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947078445*4848949931126966506</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='associawebsites.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947079608*1703268561000183561</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='wellsfargofinancial.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947080763*2601663104615123457</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='premierfitnessusa.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947081596*5402372164162724111</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='HotSpot@t-com.de'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947082719*6348785377339074540</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='hertz.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947083388*2899510406850748632</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='efax.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947084283*8201460186366434494</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='rleeermey.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947085063*4303531886058563895</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='dessci.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947085959*0522099005466128728</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='dailymotion.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947086747*2209443744911734210</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='thrifty.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947087801*2620018303721902546</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='yourdistinctdestinations.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947088470*8309349429006897223</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='abjbwill@yahoo.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947089499*0274329330141681466</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='nansemondrivergolfclub.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947089992*9111595996373338049</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='t-mobile.net'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947091025*1047198728158869302</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='r-tt.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947091803*6941320432416485819</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='rebatetrack.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947092695*6960972381316065029</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='usapromotionalcards.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947093363*1596312680822639310</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='aa.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947094188*3948395522251352836</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='smartbrief.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947095321*5958836922738432282</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='citi.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947096380*5437547773771520050</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='MAGELLANGPS.COM'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947097103*8525771262169083090</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='movietickets.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947097947*7319621552087568949</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='getsatisfaction.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947098928*8877941310739712136</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='gmacm-4.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947099927*0341595987131856786</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='mail-noreply@gmail.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947100921*7730436319503684767</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='roxioemail.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947102012*2100083353642385692</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='premierfitnessusa.ccsend.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947102891*3539203611002369804</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='xilisoft.net'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947103900*7057583353835870648</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='realage-privacypolicy.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947104789*6353174155219264453</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='marketmetrix.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947105612*6171692652683649300</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='surveysavvy.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947131510*6565343018203010503</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='ifchukars.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947132553*2535620177929063761</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='newtownemortgage.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947133868*3073285030156981759</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='mary.v.bowker@us.army.mil'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947134715*1984399770719116290</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='basspronews.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947135526*5595158918796288513</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='killins.net'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947136378*5578754086832289427</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='sendthisfile.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947137162*8744973020746254143</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='WILLIAM.GIPSON@us.army.mil'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947138041*8508648029215774179</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='susandonnerlawyer@hotmail.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947138783*3161063293719690615</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='canadapost.postescanada.ca'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947139887*8724694146328602966</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='lady_erica@hotmail.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947140505*4947505865131985811</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='lonely.rose00@gmail.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947141264*2453411218114735648</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='mortgagequestions.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947142044*5988667058463733542</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='AlfaAIC.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947142788*5802752780359810122</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='bankofamerica.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947143471*0827544313580055388</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='ladyerica@ymail.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947144280*6720411417286421453</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='icloud.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947145155*2233581041952403890</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='unitedproperty.org'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947146189*3699631599258059081</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='mortgagesvcs.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947146857*3225920239385121871</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='fedweek.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947147827*8899415435698404950</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='SHilton@isleofwightus.net'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947148608*6631345481776366612</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='gwl.ca'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947149694*7156334589526637643</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='iTunesInAppPurchaseSettlement.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<id>tag:mail.google.com,2008:filter:z0000001785947150391*8543791319673236632</id>
+		<updated>2026-08-10T18:43:23Z</updated>
+		<content></content>
+		<apps:property name='from' value='shopsavvy.com'/>
+		<apps:property name='label' value='[Gmail]/misc'/>
+		<apps:property name='shouldMarkAsRead' value='false'/>
+		<apps:property name='shouldArchive' value='true'/>
+		<apps:property name='shouldNeverSpam' value='true'/>
+		<apps:property name='shouldNeverMarkAsImportant' value='true'/>
+		<apps:property name='sizeOperator' value='s_sl'/>
+		<apps:property name='sizeUnit' value='s_smb'/>
+	</entry>
+</feed>

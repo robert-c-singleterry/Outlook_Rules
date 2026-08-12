@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ssa.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Social Security'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>

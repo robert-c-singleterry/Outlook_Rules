@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='from'                        value='atlanticshoresusa.com'/>
                 <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&amp;C'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -28,7 +28,7 @@
                 <content></content>
                 <apps:property name='from'                        value='servicetitan.com'/>
                 <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&amp;C'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -41,7 +41,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ashc@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&amp;C'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -54,7 +54,7 @@
                 <content></content>
                 <apps:property name='from'                        value='pricebook.digital'/>
                 <apps:property name='label'                      value='[Gmail]/Atlantic Shores H&amp;C'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>

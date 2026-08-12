@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='from'                        value='aaa.com'/>
                 <apps:property name='label'                      value='[Gmail]/AAA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -28,7 +28,7 @@
                 <content></content>
                 <apps:property name='from'                        value='aaatidewater.com'/>
                 <apps:property name='label'                      value='[Gmail]/AAA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -41,7 +41,7 @@
                 <content></content>
                 <apps:property name='from'                        value='tidewater.aaa.com'/>
                 <apps:property name='label'                      value='[Gmail]/AAA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -54,7 +54,7 @@
                 <content></content>
                 <apps:property name='from'                        value='aaatidewaterva.ccsend.com'/>
                 <apps:property name='label'                      value='[Gmail]/AAA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -67,7 +67,7 @@
                 <content></content>
                 <apps:property name='from'                        value='aaatidewaterva.com'/>
                 <apps:property name='label'                      value='[Gmail]/AAA'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>

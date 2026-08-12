@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='from'                        value='myloancare.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -28,7 +28,7 @@
                 <content></content>
                 <apps:property name='from'                        value='rightsignature.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -41,7 +41,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ceco-cpas.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -54,7 +54,7 @@
                 <content></content>
                 <apps:property name='from'                        value='bayviewloanservicing.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -67,7 +67,7 @@
                 <content></content>
                 <apps:property name='from'                        value='lakeviewloanservicing.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -80,7 +80,7 @@
                 <content></content>
                 <apps:property name='from'                        value='fema.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -93,7 +93,7 @@
                 <content></content>
                 <apps:property name='from'                        value='pay1040.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -106,7 +106,7 @@
                 <content></content>
                 <apps:property name='from'                        value='public.govdelivery.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -119,7 +119,7 @@
                 <content></content>
                 <apps:property name='from'                        value='hooklawcenter.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -132,7 +132,7 @@
                 <content></content>
                 <apps:property name='from'                        value='lawpay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -145,7 +145,7 @@
                 <content></content>
                 <apps:property name='from'                        value='irs.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -158,7 +158,7 @@
                 <content></content>
                 <apps:property name='from'                        value='hooklaw.net'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -171,7 +171,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ratnerplc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -184,7 +184,7 @@
                 <content></content>
                 <apps:property name='from'                        value='semeconsultingnow@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -197,7 +197,7 @@
                 <content></content>
                 <apps:property name='from'                        value='sf-notifications.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -210,7 +210,7 @@
                 <content></content>
                 <apps:property name='from'                        value='eastcoast-elderlaw.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -223,7 +223,7 @@
                 <content></content>
                 <apps:property name='from'                        value='allegiantwp.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -236,7 +236,7 @@
                 <content></content>
                 <apps:property name='from'                        value='allegiantwp.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -249,7 +249,7 @@
                 <content></content>
                 <apps:property name='from'                        value='bdreporting.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -262,7 +262,7 @@
                 <content></content>
                 <apps:property name='from'                        value='advisor360.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -275,7 +275,7 @@
                 <content></content>
                 <apps:property name='from'                        value='advicepay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -288,7 +288,7 @@
                 <content></content>
                 <apps:property name='from'                        value='rssbenefits.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -301,7 +301,7 @@
                 <content></content>
                 <apps:property name='from'                        value='fidelity.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -314,7 +314,7 @@
                 <content></content>
                 <apps:property name='from'                        value='fmr.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -327,7 +327,7 @@
                 <content></content>
                 <apps:property name='from'                        value='east-coast-elder-law'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -340,7 +340,7 @@
                 <content></content>
                 <apps:property name='from'                        value='proxyvote.com'/>
                 <apps:property name='label'                      value='[Gmail]/Taxes'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>

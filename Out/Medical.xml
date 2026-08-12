@@ -15,7 +15,7 @@
                 <content></content>
                 <apps:property name='from'                        value='webmdhealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -28,7 +28,7 @@
                 <content></content>
                 <apps:property name='from'                        value='fepblue.org'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -41,7 +41,7 @@
                 <content></content>
                 <apps:property name='from'                        value='geha.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -54,7 +54,7 @@
                 <content></content>
                 <apps:property name='from'                        value='anthem.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -67,7 +67,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ltcfeds.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -80,7 +80,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mybluememberadvisorypanel.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -93,7 +93,7 @@
                 <content></content>
                 <apps:property name='from'                        value='remindmemd.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -106,7 +106,7 @@
                 <content></content>
                 <apps:property name='from'                        value='rivhs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -119,7 +119,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mckesson.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -132,7 +132,7 @@
                 <content></content>
                 <apps:property name='from'                        value='experianhealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -145,7 +145,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patients.pgsurveying.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -158,7 +158,7 @@
                 <content></content>
                 <apps:property name='from'                        value='changehealthcare.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -171,7 +171,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mail.authorize.net'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -184,7 +184,7 @@
                 <content></content>
                 <apps:property name='from'                        value='payerexpress.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -197,7 +197,7 @@
                 <content></content>
                 <apps:property name='from'                        value='velocityuc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -210,7 +210,7 @@
                 <content></content>
                 <apps:property name='from'                        value='healthsparq.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -223,7 +223,7 @@
                 <content></content>
                 <apps:property name='from'                        value='paymentnavigator.usbank.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -236,7 +236,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mydocbill.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -249,7 +249,7 @@
                 <content></content>
                 <apps:property name='from'                        value='sentara.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -262,7 +262,7 @@
                 <content></content>
                 <apps:property name='from'                        value='livongo.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -275,7 +275,7 @@
                 <content></content>
                 <apps:property name='from'                        value='msiinnovate.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -288,7 +288,7 @@
                 <content></content>
                 <apps:property name='from'                        value='chkd.org'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -301,7 +301,7 @@
                 <content></content>
                 <apps:property name='from'                        value='globalebilling.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -314,7 +314,7 @@
                 <content></content>
                 <apps:property name='from'                        value='demandmsg.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -327,7 +327,7 @@
                 <content></content>
                 <apps:property name='from'                        value='vibranthealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -340,7 +340,7 @@
                 <content></content>
                 <apps:property name='from'                        value='wholeheartedcounselinghr.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -353,7 +353,7 @@
                 <content></content>
                 <apps:property name='from'                        value='simplepractice.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -366,7 +366,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patientportal.net'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -379,7 +379,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patient-message.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -392,7 +392,7 @@
                 <content></content>
                 <apps:property name='from'                        value='QuestDiagnostics.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -405,7 +405,7 @@
                 <content></content>
                 <apps:property name='from'                        value='health-email.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -418,7 +418,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patientco.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -431,7 +431,7 @@
                 <content></content>
                 <apps:property name='from'                        value='relatient.net'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -444,7 +444,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ltcpartners.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -457,7 +457,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patientaccounts.net'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -470,7 +470,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mypymt.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -483,7 +483,7 @@
                 <content></content>
                 <apps:property name='from'                        value='synergenhealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -496,7 +496,7 @@
                 <content></content>
                 <apps:property name='from'                        value='aegislabs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -509,7 +509,7 @@
                 <content></content>
                 <apps:property name='from'                        value='stripe.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -522,7 +522,7 @@
                 <content></content>
                 <apps:property name='from'                        value='riverside.visitpay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -535,7 +535,7 @@
                 <content></content>
                 <apps:property name='from'                        value='labcorpmessage.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -548,7 +548,7 @@
                 <content></content>
                 <apps:property name='from'                        value='crm.takeda.us'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -561,7 +561,7 @@
                 <content></content>
                 <apps:property name='from'                        value='notification.cvshealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -574,7 +574,7 @@
                 <content></content>
                 <apps:property name='from'                        value='medco.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -587,7 +587,7 @@
                 <content></content>
                 <apps:property name='from'                        value='shps.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -600,7 +600,7 @@
                 <content></content>
                 <apps:property name='from'                        value='davisvision.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -613,7 +613,7 @@
                 <content></content>
                 <apps:property name='from'                        value='Dr.arndt2@websystem2.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -626,7 +626,7 @@
                 <content></content>
                 <apps:property name='from'                        value='osc-ortho.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -639,7 +639,7 @@
                 <content></content>
                 <apps:property name='from'                        value='azumio.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -652,7 +652,7 @@
                 <content></content>
                 <apps:property name='from'                        value='modula.si'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -665,7 +665,7 @@
                 <content></content>
                 <apps:property name='from'                        value='caremark.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -678,7 +678,7 @@
                 <content></content>
                 <apps:property name='from'                        value='tpti.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -691,7 +691,7 @@
                 <content></content>
                 <apps:property name='from'                        value='tidewaterpt@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -704,7 +704,7 @@
                 <content></content>
                 <apps:property name='from'                        value='clearvisiongraftonva@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -717,7 +717,7 @@
                 <content></content>
                 <apps:property name='from'                        value='@fhms.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -730,7 +730,7 @@
                 <content></content>
                 <apps:property name='from'                        value='Dr.Arndt@websystem2.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -743,7 +743,7 @@
                 <content></content>
                 <apps:property name='from'                        value='clearvisionoptometry@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -756,7 +756,7 @@
                 <content></content>
                 <apps:property name='from'                        value='@moneris.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -769,7 +769,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mydays.club'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -782,7 +782,7 @@
                 <content></content>
                 <apps:property name='from'                        value='eyemedvisioncare.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -795,7 +795,7 @@
                 <content></content>
                 <apps:property name='from'                        value='@hrosm.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -808,7 +808,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patientfirst.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -821,7 +821,7 @@
                 <content></content>
                 <apps:property name='from'                        value='peryourhealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -834,7 +834,7 @@
                 <content></content>
                 <apps:property name='from'                        value='inforestorept@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -847,7 +847,7 @@
                 <content></content>
                 <apps:property name='from'                        value='accudocsolutions.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -860,7 +860,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patient-inquiry.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -873,7 +873,7 @@
                 <content></content>
                 <apps:property name='from'                        value='wandagomes61@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -886,7 +886,7 @@
                 <content></content>
                 <apps:property name='from'                        value='intuithealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -899,7 +899,7 @@
                 <content></content>
                 <apps:property name='from'                        value='medfusion.net'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -912,7 +912,7 @@
                 <content></content>
                 <apps:property name='from'                        value='@whatevermedia.net'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -925,7 +925,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mgomes.ethos@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -938,7 +938,7 @@
                 <content></content>
                 <apps:property name='from'                        value='medfusion.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -951,7 +951,7 @@
                 <content></content>
                 <apps:property name='from'                        value='patientally.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -964,7 +964,7 @@
                 <content></content>
                 <apps:property name='from'                        value='valantmed.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -977,7 +977,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mydays.club'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -990,7 +990,7 @@
                 <content></content>
                 <apps:property name='from'                        value='chat1.2t4u.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1003,7 +1003,7 @@
                 <content></content>
                 <apps:property name='from'                        value='reminderXchange.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1016,7 +1016,7 @@
                 <content></content>
                 <apps:property name='from'                        value='athenahealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1029,7 +1029,7 @@
                 <content></content>
                 <apps:property name='from'                        value='poscorp.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1042,7 +1042,7 @@
                 <content></content>
                 <apps:property name='from'                        value='aciondemand.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1055,7 +1055,7 @@
                 <content></content>
                 <apps:property name='from'                        value='healthcaremessage.net'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1068,7 +1068,7 @@
                 <content></content>
                 <apps:property name='from'                        value='cvshealthalerts.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1081,7 +1081,7 @@
                 <content></content>
                 <apps:property name='from'                        value='myhealthrecord.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1094,7 +1094,7 @@
                 <content></content>
                 <apps:property name='from'                        value='INFINITI-LABS.COM'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1107,7 +1107,7 @@
                 <content></content>
                 <apps:property name='from'                        value='instamed.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1120,7 +1120,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ePayItOnline@dma.us'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1133,7 +1133,7 @@
                 <content></content>
                 <apps:property name='from'                        value='escalentinnovate.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1146,7 +1146,7 @@
                 <content></content>
                 <apps:property name='from'                        value='clockwisemd.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1159,7 +1159,7 @@
                 <content></content>
                 <apps:property name='from'                        value='sentara.visitpay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1172,7 +1172,7 @@
                 <content></content>
                 <apps:property name='from'                        value='infinity.pcc.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1185,7 +1185,7 @@
                 <content></content>
                 <apps:property name='from'                        value='sentarahealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1198,7 +1198,7 @@
                 <content></content>
                 <apps:property name='from'                        value='teladochealth.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1211,7 +1211,7 @@
                 <content></content>
                 <apps:property name='from'                        value='sentara.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1224,7 +1224,7 @@
                 <content></content>
                 <apps:property name='from'                        value='benselect.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1237,7 +1237,7 @@
                 <content></content>
                 <apps:property name='from'                        value='labcorpservicemessage.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1250,7 +1250,7 @@
                 <content></content>
                 <apps:property name='from'                        value='dr.anneli.barrios@gmail.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1263,7 +1263,7 @@
                 <content></content>
                 <apps:property name='from'                        value='msiopinion.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1276,7 +1276,7 @@
                 <content></content>
                 <apps:property name='from'                        value='wellnesscardsupport.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1289,7 +1289,7 @@
                 <content></content>
                 <apps:property name='from'                        value='messageinsite.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1302,7 +1302,7 @@
                 <content></content>
                 <apps:property name='from'                        value='bvchampton.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1315,7 +1315,7 @@
                 <content></content>
                 <apps:property name='from'                        value='letsgetchecked.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1328,7 +1328,7 @@
                 <content></content>
                 <apps:property name='from'                        value='everlywell.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1341,7 +1341,7 @@
                 <content></content>
                 <apps:property name='from'                        value='mednet.ucla.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1354,7 +1354,7 @@
                 <content></content>
                 <apps:property name='from'                        value='goodrx.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1367,7 +1367,7 @@
                 <content></content>
                 <apps:property name='from'                        value='g.ucla.edu'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1380,7 +1380,7 @@
                 <content></content>
                 <apps:property name='from'                        value='756endo.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1393,7 +1393,7 @@
                 <content></content>
                 <apps:property name='from'                        value='labbillpay.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1406,7 +1406,7 @@
                 <content></content>
                 <apps:property name='from'                        value='bcbsfepvision.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1419,7 +1419,7 @@
                 <content></content>
                 <apps:property name='from'                        value='medicare.gov'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1432,7 +1432,7 @@
                 <content></content>
                 <apps:property name='from'                        value='notificationemails.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1445,7 +1445,7 @@
                 <content></content>
                 <apps:property name='from'                        value='amcpayment.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1458,7 +1458,7 @@
                 <content></content>
                 <apps:property name='from'                        value='ihealthlabs.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1471,7 +1471,7 @@
                 <content></content>
                 <apps:property name='from'                        value='smilereminder.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1484,7 +1484,7 @@
                 <content></content>
                 <apps:property name='from'                        value='thelittleclinic.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
@@ -1497,7 +1497,7 @@
                 <content></content>
                 <apps:property name='from'                        value='myupdox.com'/>
                 <apps:property name='label'                      value='[Gmail]/Medical'/>
-                <apps:property name='shouldMarkAsRead'           value='true'/>
+                <apps:property name='shouldMarkAsRead'           value='false'/>
                 <apps:property name='shouldArchive'              value='true'/>
                 <apps:property name='shouldNeverSpam'            value='true'/>
                 <apps:property name='shouldNeverMarkAsImportant' value='true'/>
